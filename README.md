@@ -2,7 +2,7 @@
 
 Games of *Railroad Tycoon 3* that a computer player won, to watch for yourself, and the results of the experiments behind them.
 
-The player is the bot of [rt3engine](https://github.com/diegoami/rt3engine), an open engine that plays *Railroad Tycoon 3* from your own copy of the game. The bot is an ordinary program, not a language model. It sees what a person sees in the window: the goals, prices, towns, industries and its own books.
+The player is the bot of [rt3engine](https://github.com/diegoami/rt3engine), an open engine that plays *Railroad Tycoon 3* from your own copy of the game. The bot is an ordinary program, not a language model. It plays mostly by what a person sees in the window: the goals, prices, towns, industries and its own books. A check of 27 December found two things it reads that the window does not show a person: how many travellers want to go to each town, with their fares, before a line leads there; and the exact minutes and fuel of every locomotive over a line that is not laid yet. It also knows some numbers of the rules, such as how long passengers wait. What these are worth is being measured.
 
 **23 of the 32 scenarios are won in gold here.**
 
