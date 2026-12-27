@@ -1,0 +1,300 @@
+{
+  "boot": {
+    "bridges": 2,
+    "costs": 1,
+    "events": 3,
+    "express": 1,
+    "freight": 3,
+    "industry": 1,
+    "level": 1,
+    "map": "Central Pacific",
+    "map_sha256": "27d9709836ddd5d32d7c57395e189b2c964f82b8ac22273565bd7ebc5e90ee67",
+    "market": 1,
+    "money": 3,
+    "months": 1200,
+    "opening": 1,
+    "pull": 1,
+    "rules": 11,
+    "saved_consist": false,
+    "saved_route": false,
+    "seed": 50,
+    "services": 1,
+    "standing": 1,
+    "stations": [],
+    "territories": 1,
+    "towns": 2,
+    "track_limit": 1,
+    "trains": 6
+  },
+  "configuration": {
+    "binary_sha256": "4dff101544341d095647dca387b9da6962f06a247e150cb3cbbd487398ea9f0a",
+    "cars": null,
+    "computer_players": 0,
+    "content": "rt3-content/v1:77cbf4f10b80278002890dcf5ee83c34457b08f7832fd36db58a621750925bc6",
+    "controller": "objective",
+    "git_commit": "6410d4b885bcdb10ce3599f7b817f633d6441a3d",
+    "locomotive": null,
+    "map": "Central Pacific",
+    "map_sha256": "27d9709836ddd5d32d7c57395e189b2c964f82b8ac22273565bd7ebc5e90ee67",
+    "months": 1200,
+    "ordinary": false,
+    "preferred_answer": null,
+    "profile": "vanilla-105",
+    "schema": 1,
+    "seed": 50,
+    "trains": null
+  },
+  "decisions_sha256": "3475c8aed58d100a4f6098478041889d2c98e68c184b1af65ad3ca09629def8c",
+  "finish": {
+    "book_value": 41652262.17249965,
+    "cash": 3339713.1724996488,
+    "company_lost_on": null,
+    "date": "February 1870",
+    "debt": 0.0,
+    "lifetime_costs": 23300055.57658462,
+    "lifetime_revenue": 66792317.750010885,
+    "objectives": {
+      "bronze": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "Sacramento to Salt Lake City"
+          }
+        ],
+        "first_year": 1875,
+        "judged": true,
+        "last_year": 1875
+      },
+      "gold": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "Sacramento to Salt Lake City"
+          },
+          {
+            "met": true,
+            "text": "Book value $41,652K of $10M"
+          },
+          {
+            "met": true,
+            "text": "29 of 10 loads of troops"
+          }
+        ],
+        "first_year": null,
+        "judged": true,
+        "last_year": 1875
+      },
+      "silver": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "Salt Lake City to Sacramento"
+          },
+          {
+            "met": true,
+            "text": "Book value $41,652K of $10M"
+          }
+        ],
+        "first_year": 1875,
+        "judged": true,
+        "last_year": 1875
+      }
+    },
+    "orders": 696,
+    "outcome_date": "January 1870",
+    "personal_net_worth": 5428832,
+    "result": "gold",
+    "scenario": "gold in January 1870",
+    "simulated_years": 15.083333333333334,
+    "standings": null,
+    "state_sha256": "e6fff08c75a69bf620d361ac65b4c0a49ab14fba50697f4314dd5168fd3c8f9c",
+    "tested_award_player": null,
+    "tick": 5430,
+    "unsupported_event_effects": {}
+  },
+  "folder": "7e214ae9dd43aedb1b36ee75a7b800e44a82d7ae8683678b67db6f2b6a4af08c-recorded",
+  "guide_sha256": "5e8b9c3f09f57bf1591d99c468b4ec9e6f4008cf0a45aeb7f233ecf243112b7a",
+  "id": "7e214ae9dd43aedb1b36ee75a7b800e44a82d7ae8683678b67db6f2b6a4af08c",
+  "opening": {
+    "active_rivals": 0,
+    "cash": 1100000.0,
+    "date": "January 1855",
+    "personal_net_worth": 260000,
+    "stations": 0,
+    "trains": 0
+  },
+  "resumed": false,
+  "schema": 1,
+  "timing_s": {
+    "loading": 0.497517963,
+    "persistence": 6.352638588,
+    "simulation": 1.6465469929999998,
+    "strategy": 2.811970099,
+    "total": 14.492677296,
+    "verification": 3.164269387
+  },
+  "verified": true,
+  "walkthrough_eligible": true,
+  "years": [
+    {
+      "cash": 214216.0768667362,
+      "costs": 139230.89249807777,
+      "debt": 500000.0,
+      "industry": 171355.2916602413,
+      "net_worth": 353170,
+      "revenue": 680086.9693946163,
+      "trains": 3,
+      "year": 1855
+    },
+    {
+      "cash": 412760.4217084637,
+      "costs": 307955.6822051487,
+      "debt": 1500000.0,
+      "industry": 160664.78342433486,
+      "net_worth": 490019,
+      "revenue": 1165631.0270766793,
+      "trains": 8,
+      "year": 1856
+    },
+    {
+      "cash": 859580.1172271929,
+      "costs": 714471.2061517913,
+      "debt": 3000000.0,
+      "industry": 198997.0221361562,
+      "net_worth": 811192,
+      "revenue": 2068768.9017748288,
+      "trains": 16,
+      "year": 1857
+    },
+    {
+      "cash": 858830.6602379464,
+      "costs": 842949.5555351409,
+      "debt": 3000000.0,
+      "industry": 375273.06910918804,
+      "net_worth": 1267407,
+      "revenue": 2889200.098650206,
+      "trains": 16,
+      "year": 1858
+    },
+    {
+      "cash": 1071356.1107233353,
+      "costs": 1065997.7893476589,
+      "debt": 3000000.0,
+      "industry": 510337.8775767939,
+      "net_worth": 1362826,
+      "revenue": 2658179.239881482,
+      "trains": 20,
+      "year": 1859
+    },
+    {
+      "cash": 1173350.1286280176,
+      "costs": 1269810.609827354,
+      "debt": 3000000.0,
+      "industry": 679671.7701144528,
+      "net_worth": 1893721,
+      "revenue": 4535042.627780469,
+      "trains": 24,
+      "year": 1860
+    },
+    {
+      "cash": 1237896.4990664541,
+      "costs": 1474154.602059438,
+      "debt": 3000000.0,
+      "industry": 904329.7152220889,
+      "net_worth": 1877007,
+      "revenue": 3585700.9725463074,
+      "trains": 24,
+      "year": 1861
+    },
+    {
+      "cash": 1197472.0585295625,
+      "costs": 1604818.3605685197,
+      "debt": 3000000.0,
+      "industry": 1098238.3789423774,
+      "net_worth": 2146604,
+      "revenue": 4540115.920080058,
+      "trains": 28,
+      "year": 1862
+    },
+    {
+      "cash": 1625648.759953307,
+      "costs": 1812939.2336812187,
+      "debt": 2500000.0,
+      "industry": 1092969.9432100118,
+      "net_worth": 1848583,
+      "revenue": 3869060.935153369,
+      "trains": 31,
+      "year": 1863
+    },
+    {
+      "cash": 1613387.0632818576,
+      "costs": 1796615.9827633854,
+      "debt": 3000000.0,
+      "industry": 964219.4890212072,
+      "net_worth": 1961697,
+      "revenue": 3548707.286140356,
+      "trains": 36,
+      "year": 1864
+    },
+    {
+      "cash": 736137.5972771265,
+      "costs": 1882371.5010593124,
+      "debt": 3000000.0,
+      "industry": 981913.2366410941,
+      "net_worth": 2176790,
+      "revenue": 3881103.035103008,
+      "trains": 42,
+      "year": 1865
+    },
+    {
+      "cash": 2695351.638326877,
+      "costs": 1818244.7895008363,
+      "debt": 0.0,
+      "industry": 1393598.981844116,
+      "net_worth": 3732642,
+      "revenue": 8125786.830598973,
+      "trains": 43,
+      "year": 1866
+    },
+    {
+      "cash": 4193340.837948459,
+      "costs": 2294681.349069562,
+      "debt": 0.0,
+      "industry": 2206443.9429464974,
+      "net_worth": 4488243,
+      "revenue": 7755083.548781455,
+      "trains": 50,
+      "year": 1867
+    },
+    {
+      "cash": 2579151.3844566047,
+      "costs": 2789587.7597100884,
+      "debt": 0.0,
+      "industry": 3585039.7522314675,
+      "net_worth": 5035083,
+      "revenue": 8032398.306308627,
+      "trains": 50,
+      "year": 1868
+    },
+    {
+      "cash": 5115731.473402134,
+      "costs": 3215229.524011649,
+      "debt": 0.0,
+      "industry": 4175802.5960797146,
+      "net_worth": 5423384,
+      "revenue": 8503809.613047495,
+      "trains": 50,
+      "year": 1869
+    },
+    {
+      "cash": 3339713.1724996488,
+      "costs": 270996.73859543726,
+      "debt": 0.0,
+      "industry": 369602.2213843614,
+      "net_worth": 5428832,
+      "revenue": 953642.4376929551,
+      "trains": 51,
+      "year": 1870
+    }
+  ]
+}

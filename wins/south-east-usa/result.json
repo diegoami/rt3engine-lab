@@ -1,0 +1,269 @@
+{
+  "boot": {
+    "bridges": 2,
+    "costs": 1,
+    "events": 3,
+    "express": 1,
+    "freight": 2,
+    "industry": 1,
+    "level": 1,
+    "map": "South East USA",
+    "map_sha256": "20bdd9d7c8b40b91909c6b747aea1317e10afe713386939ad096b28f1f1e38cd",
+    "market": 1,
+    "money": 3,
+    "months": 1200,
+    "opening": 1,
+    "pull": 1,
+    "rules": 11,
+    "saved_consist": false,
+    "saved_route": false,
+    "seed": 11,
+    "services": 1,
+    "standing": 1,
+    "stations": [],
+    "territories": 1,
+    "towns": 2,
+    "trains": 5
+  },
+  "configuration": {
+    "binary_sha256": "7efc7a803f6d9ca66a3a15cda690e776efa85442eb66c08c970bc58b9083e85f",
+    "cars": null,
+    "computer_players": 0,
+    "content": "rt3-content/v1:77cbf4f10b80278002890dcf5ee83c34457b08f7832fd36db58a621750925bc6",
+    "controller": "objective",
+    "git_commit": "024a7a67e1ca1b9df47528273fca734a4fed1e8c",
+    "locomotive": null,
+    "map": "South East USA",
+    "map_sha256": "20bdd9d7c8b40b91909c6b747aea1317e10afe713386939ad096b28f1f1e38cd",
+    "months": 1200,
+    "ordinary": false,
+    "preferred_answer": null,
+    "profile": "vanilla-105",
+    "schema": 1,
+    "seed": 11,
+    "trains": null
+  },
+  "decisions_sha256": "356e8ba9e32ce8cd6dc95d29aaedad83f61c32c087446a6525f9ffcabf7dfd9d",
+  "finish": {
+    "book_value": 37253143.82861065,
+    "cash": 1503832.8286106505,
+    "company_lost_on": null,
+    "date": "September 1845",
+    "debt": 5500000.0,
+    "lifetime_costs": 25686665.807546288,
+    "lifetime_revenue": 64997309.63846662,
+    "objectives": {
+      "bronze": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "Birmingham to Memphis"
+          },
+          {
+            "met": true,
+            "text": "106 of 100 loads of cotton"
+          }
+        ],
+        "first_year": 1850,
+        "judged": true,
+        "last_year": null
+      },
+      "gold": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "Jacksonville to Atlanta"
+          },
+          {
+            "met": true,
+            "text": "Birmingham to Memphis"
+          },
+          {
+            "met": true,
+            "text": "5,039 of 5,000 miles of track"
+          },
+          {
+            "met": true,
+            "text": "184 of 50 lumber"
+          },
+          {
+            "met": true,
+            "text": "106 of 100 cotton"
+          }
+        ],
+        "first_year": null,
+        "judged": true,
+        "last_year": null
+      },
+      "silver": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "Jacksonville to Atlanta"
+          },
+          {
+            "met": true,
+            "text": "Birmingham to Memphis"
+          },
+          {
+            "met": true,
+            "text": "184 of 50 loads of lumber"
+          },
+          {
+            "met": true,
+            "text": "106 of 100 loads of cotton"
+          }
+        ],
+        "first_year": 1850,
+        "judged": true,
+        "last_year": null
+      }
+    },
+    "orders": 859,
+    "outcome_date": "August 1845",
+    "personal_net_worth": 4544381,
+    "result": "gold",
+    "scenario": "gold in August 1845",
+    "simulated_years": 10.666666666666666,
+    "standings": null,
+    "state_sha256": "27590da3257e62d6fe5c19b69c39ef1e525b759889823e3a511ea2f1891c2749",
+    "tested_award_player": null,
+    "tick": 3840,
+    "unsupported_event_effects": {}
+  },
+  "folder": "f935217b8efcfb2b0dcb08558b4e88675941c6b32f9a47ae5b0642cf3025b8f9-recorded",
+  "guide_sha256": "baa101e7fab2c5ff0458dc6a146972e230ec50fc9c00f89c05838ef85f64a579",
+  "id": "f935217b8efcfb2b0dcb08558b4e88675941c6b32f9a47ae5b0642cf3025b8f9",
+  "opening": {
+    "active_rivals": 0,
+    "cash": 1100000.0,
+    "date": "January 1835",
+    "personal_net_worth": 100000,
+    "stations": 0,
+    "trains": 0
+  },
+  "resumed": false,
+  "schema": 1,
+  "timing_s": {
+    "loading": 1.5991362580000001,
+    "persistence": 24.68891314,
+    "simulation": 3.476713475,
+    "strategy": 13.302563515,
+    "total": 55.752783455,
+    "verification": 12.605739181
+  },
+  "verified": true,
+  "walkthrough_eligible": true,
+  "years": [
+    {
+      "cash": 104452.38800021262,
+      "costs": 189373.52215603762,
+      "debt": 500000.0,
+      "industry": 0.0,
+      "net_worth": 146870,
+      "revenue": 498790.91015625,
+      "trains": 6,
+      "year": 1835
+    },
+    {
+      "cash": 22973.48763616708,
+      "costs": 384088.437307311,
+      "debt": 1000000.0,
+      "industry": 1853.712968655725,
+      "net_worth": 263701,
+      "revenue": 1224122.5369432652,
+      "trains": 9,
+      "year": 1836
+    },
+    {
+      "cash": 1002956.1701615548,
+      "costs": 702174.6389680107,
+      "debt": 1500000.0,
+      "industry": 12182.640585195528,
+      "net_worth": 785244,
+      "revenue": 3814894.3214933993,
+      "trains": 23,
+      "year": 1837
+    },
+    {
+      "cash": 1120832.7526880773,
+      "costs": 1187667.0663087403,
+      "debt": 1500000.0,
+      "industry": 51710.42696531571,
+      "net_worth": 1307600,
+      "revenue": 4258602.649133284,
+      "trains": 34,
+      "year": 1838
+    },
+    {
+      "cash": 1629483.8902622778,
+      "costs": 1880974.6136620073,
+      "debt": 2000000.0,
+      "industry": 55908.184883838054,
+      "net_worth": 1687458,
+      "revenue": 4852074.751534227,
+      "trains": 53,
+      "year": 1839
+    },
+    {
+      "cash": 945829.9801079748,
+      "costs": 2566065.5311903413,
+      "debt": 2000000.0,
+      "industry": 59679.059078211256,
+      "net_worth": 2573505,
+      "revenue": 6456183.62133407,
+      "trains": 60,
+      "year": 1840
+    },
+    {
+      "cash": 1331350.6051439054,
+      "costs": 3079398.1757266726,
+      "debt": 3000000.0,
+      "industry": 101965.97488876974,
+      "net_worth": 3162447,
+      "revenue": 6877562.8010606505,
+      "trains": 60,
+      "year": 1841
+    },
+    {
+      "cash": 1956482.3990055744,
+      "costs": 3468928.877347272,
+      "debt": 4000000.0,
+      "industry": 255131.82299623487,
+      "net_worth": 3604290,
+      "revenue": 7867523.671506982,
+      "trains": 59,
+      "year": 1842
+    },
+    {
+      "cash": 1064049.7132282848,
+      "costs": 3988172.410175083,
+      "debt": 4500000.0,
+      "industry": 381949.0949350819,
+      "net_worth": 4696287,
+      "revenue": 10835382.72469578,
+      "trains": 60,
+      "year": 1843
+    },
+    {
+      "cash": 2729902.321494281,
+      "costs": 4716630.274271008,
+      "debt": 5500000.0,
+      "industry": 695083.640159227,
+      "net_worth": 4999432,
+      "revenue": 10901281.882835023,
+      "trains": 60,
+      "year": 1844
+    },
+    {
+      "cash": 1503832.8286106505,
+      "costs": 3523192.2604338042,
+      "debt": 5500000.0,
+      "industry": 798436.2462893212,
+      "net_worth": 4544381,
+      "revenue": 7410889.767773688,
+      "trains": 61,
+      "year": 1845
+    }
+  ]
+}

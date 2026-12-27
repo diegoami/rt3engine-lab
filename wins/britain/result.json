@@ -1,0 +1,184 @@
+{
+  "boot": {
+    "bridges": 2,
+    "costs": 1,
+    "events": 3,
+    "express": 1,
+    "freight": 3,
+    "industry": 1,
+    "level": 1,
+    "map": "Britain",
+    "map_sha256": "a10e771ca3bf8d62cb973ad957a74a786640611a3d5fc2350872a1e415d06723",
+    "market": 1,
+    "money": 3,
+    "months": 1200,
+    "opening": 1,
+    "pull": 1,
+    "rivals": 11,
+    "rules": 11,
+    "saved_consist": false,
+    "saved_route": false,
+    "seed": 45,
+    "services": 1,
+    "standing": 1,
+    "stations": [],
+    "territories": 1,
+    "towns": 2,
+    "trains": 6
+  },
+  "configuration": {
+    "binary_sha256": "54842ea03dc841c15a5069d0f59640d4735769b1f40781e10309f9f492b898f3",
+    "cars": null,
+    "computer_players": 0,
+    "content": "rt3-content/v1:77cbf4f10b80278002890dcf5ee83c34457b08f7832fd36db58a621750925bc6",
+    "controller": "objective",
+    "git_commit": "bd15790a14ab8e6cb620a6c4f84b2d114ab41eee",
+    "locomotive": null,
+    "map": "Britain",
+    "map_sha256": "a10e771ca3bf8d62cb973ad957a74a786640611a3d5fc2350872a1e415d06723",
+    "months": 1200,
+    "ordinary": false,
+    "preferred_answer": null,
+    "profile": "vanilla-105",
+    "schema": 1,
+    "seed": 45,
+    "trains": null
+  },
+  "decisions_sha256": "2a8931227a7bc0f9c5e403005d261cd3817c36d69b1a90811000953742e803a1",
+  "finish": {
+    "book_value": 4466000.116179023,
+    "cash": 808919.1161790222,
+    "company_lost_on": null,
+    "date": "November 1843",
+    "debt": 11000000.0,
+    "lifetime_costs": 3464888.6821311275,
+    "lifetime_revenue": 9350880.989020795,
+    "objectives": {
+      "bronze": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "London to Edinburgh"
+          }
+        ],
+        "first_year": 1865,
+        "judged": true,
+        "last_year": 1865
+      },
+      "gold": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "London to Edinburgh"
+          },
+          {
+            "met": true,
+            "text": "Average speed 12 of 12 mph in past years"
+          },
+          {
+            "met": true,
+            "text": "No other company there"
+          }
+        ],
+        "first_year": null,
+        "judged": true,
+        "last_year": 1865
+      },
+      "silver": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "London to Edinburgh"
+          },
+          {
+            "met": true,
+            "text": "Average speed 12 of 12 mph in past years"
+          }
+        ],
+        "first_year": 1865,
+        "judged": true,
+        "last_year": 1865
+      }
+    },
+    "orders": 273,
+    "outcome_date": "October 1843",
+    "personal_net_worth": 1054095,
+    "result": "gold",
+    "scenario": "gold in October 1843",
+    "simulated_years": 3.8333333333333335,
+    "standings": null,
+    "state_sha256": "25e7d1e29e3ffa839207a5f19f4662279d52466952633ca3bd053feb8f02fc6d",
+    "tested_award_player": {
+      "event": 1,
+      "human": true,
+      "id": 1
+    },
+    "tick": 1380,
+    "unsupported_event_effects": {}
+  },
+  "folder": "4dc8af0d314a57c93d43eda8e4ef3f98572def5681973d9cf1508c1be333533e-recorded",
+  "guide_sha256": "a1bb5a0c69a3cd3a0b7c120d8caf1eb6405ae9701f3776bc62968bed85047142",
+  "id": "4dc8af0d314a57c93d43eda8e4ef3f98572def5681973d9cf1508c1be333533e",
+  "opening": {
+    "active_rivals": 0,
+    "cash": 1100000.0,
+    "date": "January 1840",
+    "personal_net_worth": 100000,
+    "stations": 0,
+    "trains": 0
+  },
+  "resumed": false,
+  "schema": 1,
+  "timing_s": {
+    "loading": 0.418662606,
+    "persistence": 2.41853797,
+    "simulation": 0.407334307,
+    "strategy": 1.027514539,
+    "total": 5.36244269,
+    "verification": 1.072401167
+  },
+  "verified": true,
+  "walkthrough_eligible": true,
+  "years": [
+    {
+      "cash": 197294.5162189917,
+      "costs": 195658.53700366485,
+      "debt": 500000.0,
+      "industry": 0.0,
+      "net_worth": 245036,
+      "revenue": 1011468.0532226562,
+      "trains": 8,
+      "year": 1840
+    },
+    {
+      "cash": 600233.0447219373,
+      "costs": 740652.195690925,
+      "debt": 2000000.0,
+      "industry": 0.0,
+      "net_worth": 380742,
+      "revenue": 1519490.1320800781,
+      "trains": 15,
+      "year": 1841
+    },
+    {
+      "cash": 577554.4287983356,
+      "costs": 1095413.75569274,
+      "debt": 3500000.0,
+      "industry": 22816.183226170488,
+      "net_worth": 751864,
+      "revenue": 2775149.1397691397,
+      "trains": 27,
+      "year": 1842
+    },
+    {
+      "cash": 808919.1161790222,
+      "costs": 1433164.1937437975,
+      "debt": 11000000.0,
+      "industry": 67644.01087275146,
+      "net_worth": 1054095,
+      "revenue": 4044773.6639489206,
+      "trains": 39,
+      "year": 1843
+    }
+  ]
+}

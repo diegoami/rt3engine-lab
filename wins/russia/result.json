@@ -1,0 +1,351 @@
+{
+  "boot": {
+    "bridges": 2,
+    "costs": 1,
+    "events": 3,
+    "express": 1,
+    "freight": 3,
+    "industry": 1,
+    "level": 1,
+    "map": "Russia",
+    "map_sha256": "a373f2fafee9de125d15684a0883e2c7177025c61c44c60d4c84967594caf63b",
+    "market": 1,
+    "money": 3,
+    "months": 1200,
+    "opening": 1,
+    "pull": 1,
+    "rules": 11,
+    "saved_consist": false,
+    "saved_route": false,
+    "seed": 49,
+    "services": 1,
+    "standing": 1,
+    "stations": [],
+    "territories": 1,
+    "towns": 2,
+    "trains": 6
+  },
+  "configuration": {
+    "binary_sha256": "4dff101544341d095647dca387b9da6962f06a247e150cb3cbbd487398ea9f0a",
+    "cars": null,
+    "computer_players": 0,
+    "content": "rt3-content/v1:77cbf4f10b80278002890dcf5ee83c34457b08f7832fd36db58a621750925bc6",
+    "controller": "objective",
+    "git_commit": "6410d4b885bcdb10ce3599f7b817f633d6441a3d",
+    "locomotive": null,
+    "map": "Russia",
+    "map_sha256": "a373f2fafee9de125d15684a0883e2c7177025c61c44c60d4c84967594caf63b",
+    "months": 1200,
+    "ordinary": false,
+    "preferred_answer": null,
+    "profile": "vanilla-105",
+    "schema": 1,
+    "seed": 49,
+    "trains": null
+  },
+  "decisions_sha256": "e6b5363fb4e62953c6949f7e2d6654d3a657d24ced66f19ec8e4650a09cc9d87",
+  "finish": {
+    "book_value": 84259181.29054478,
+    "cash": 5313551.2905447865,
+    "company_lost_on": null,
+    "date": "June 1875",
+    "debt": 5500000.0,
+    "lifetime_costs": 79741245.23240423,
+    "lifetime_revenue": 171810426.52294874,
+    "objectives": {
+      "bronze": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "St. Petersburg to Moscow"
+          },
+          {
+            "met": true,
+            "text": "Moscow to Kirov"
+          },
+          {
+            "met": true,
+            "text": "177 of 25 loads of troops"
+          }
+        ],
+        "first_year": 1878,
+        "judged": true,
+        "last_year": null
+      },
+      "gold": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "St. Petersburg to Moscow"
+          },
+          {
+            "met": true,
+            "text": "Moscow to Kirov"
+          },
+          {
+            "met": true,
+            "text": "Kiev to Saratov"
+          },
+          {
+            "met": true,
+            "text": "Odessa to Astrakhan"
+          },
+          {
+            "met": true,
+            "text": "177 of 175 troops"
+          },
+          {
+            "met": true,
+            "text": "38 of 35 weapons"
+          }
+        ],
+        "first_year": null,
+        "judged": true,
+        "last_year": null
+      },
+      "silver": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "St. Petersburg to Moscow"
+          },
+          {
+            "met": true,
+            "text": "Moscow to Kirov"
+          },
+          {
+            "met": true,
+            "text": "Kiev to Saratov"
+          },
+          {
+            "met": true,
+            "text": "177 of 100 troops"
+          },
+          {
+            "met": true,
+            "text": "38 of 10 weapons"
+          }
+        ],
+        "first_year": 1878,
+        "judged": true,
+        "last_year": null
+      }
+    },
+    "orders": 1652,
+    "outcome_date": "May 1875",
+    "personal_net_worth": 7062553,
+    "result": "gold",
+    "scenario": "gold in May 1875",
+    "simulated_years": 17.416666666666668,
+    "standings": null,
+    "state_sha256": "86f899735d2b15837dc46bccc499475f1c37209953f1dde53b11830c94cff022",
+    "tested_award_player": null,
+    "tick": 6270,
+    "unsupported_event_effects": {}
+  },
+  "folder": "b8dc2d38053f5bf987423daf3c6e041ae90e52be3a12e26f74f58886b5d988e7-recorded",
+  "guide_sha256": "5d2ad3ddba4bdd5226e5929b2bc3f208cbf896c80e45572cf1aac2f5d6a28994",
+  "id": "b8dc2d38053f5bf987423daf3c6e041ae90e52be3a12e26f74f58886b5d988e7",
+  "opening": {
+    "active_rivals": 0,
+    "cash": 2200000.0,
+    "date": "January 1858",
+    "personal_net_worth": 200000,
+    "stations": 0,
+    "trains": 0
+  },
+  "resumed": false,
+  "schema": 1,
+  "timing_s": {
+    "loading": 1.148292,
+    "persistence": 39.786438438,
+    "simulation": 7.822962581,
+    "strategy": 50.696942998,
+    "total": 120.806810068,
+    "verification": 21.243921032
+  },
+  "verified": true,
+  "walkthrough_eligible": true,
+  "years": [
+    {
+      "cash": 85484.06791872997,
+      "costs": 333263.3943475843,
+      "debt": 500000.0,
+      "industry": 25550.01841865788,
+      "net_worth": 447524,
+      "revenue": 1779638.462266314,
+      "trains": 11,
+      "year": 1858
+    },
+    {
+      "cash": 965647.3847013282,
+      "costs": 1163615.5133258905,
+      "debt": 4500000.0,
+      "industry": 106652.73416122285,
+      "net_worth": 682137,
+      "revenue": 2587088.830108489,
+      "trains": 23,
+      "year": 1859
+    },
+    {
+      "cash": 898239.723218126,
+      "costs": 1526420.2522610435,
+      "debt": 5000000.0,
+      "industry": 221114.44234034294,
+      "net_worth": 997371,
+      "revenue": 3506967.5907778423,
+      "trains": 36,
+      "year": 1860
+    },
+    {
+      "cash": 789947.290524155,
+      "costs": 1905880.222657533,
+      "debt": 6000000.0,
+      "industry": 248356.3509987204,
+      "net_worth": 1118538,
+      "revenue": 3498447.789963564,
+      "trains": 40,
+      "year": 1861
+    },
+    {
+      "cash": 1887574.464499271,
+      "costs": 1936002.0256351074,
+      "debt": 6000000.0,
+      "industry": 278575.9114022122,
+      "net_worth": 1021550,
+      "revenue": 3303629.199610222,
+      "trains": 33,
+      "year": 1862
+    },
+    {
+      "cash": 1677100.8858499823,
+      "costs": 1878672.3890547343,
+      "debt": 6000000.0,
+      "industry": 232932.52463884186,
+      "net_worth": 1055020,
+      "revenue": 2801983.810405446,
+      "trains": 31,
+      "year": 1863
+    },
+    {
+      "cash": 1158443.9346666043,
+      "costs": 1918502.8632664606,
+      "debt": 6000000.0,
+      "industry": 348135.8495830633,
+      "net_worth": 1428127,
+      "revenue": 4594845.912083063,
+      "trains": 47,
+      "year": 1864
+    },
+    {
+      "cash": 1929312.0613684978,
+      "costs": 2490442.0471620057,
+      "debt": 7000000.0,
+      "industry": 798017.6327261985,
+      "net_worth": 2654188,
+      "revenue": 7735497.173863903,
+      "trains": 60,
+      "year": 1865
+    },
+    {
+      "cash": 1817520.1136615418,
+      "costs": 3611069.0358088445,
+      "debt": 7500000.0,
+      "industry": 1009270.3025794527,
+      "net_worth": 4590752,
+      "revenue": 12561139.088101901,
+      "trains": 60,
+      "year": 1866
+    },
+    {
+      "cash": 2435178.055958247,
+      "costs": 5158390.196232861,
+      "debt": 7500000.0,
+      "industry": 1332306.562357712,
+      "net_worth": 6369192,
+      "revenue": 13106235.138529584,
+      "trains": 60,
+      "year": 1867
+    },
+    {
+      "cash": 3696058.333962819,
+      "costs": 6425977.961875282,
+      "debt": 7500000.0,
+      "industry": 1590921.605236319,
+      "net_worth": 7965648,
+      "revenue": 16462655.239879861,
+      "trains": 62,
+      "year": 1868
+    },
+    {
+      "cash": 4370305.539880553,
+      "costs": 7485795.467133671,
+      "debt": 8500000.0,
+      "industry": 1450849.0531783793,
+      "net_worth": 8210406,
+      "revenue": 17852161.673051417,
+      "trains": 63,
+      "year": 1869
+    },
+    {
+      "cash": 3736240.2702905014,
+      "costs": 8283550.665221356,
+      "debt": 8500000.0,
+      "industry": 1604295.6804213524,
+      "net_worth": 9370287,
+      "revenue": 17653902.395631313,
+      "trains": 63,
+      "year": 1870
+    },
+    {
+      "cash": 2419906.0131990737,
+      "costs": 8862408.03012424,
+      "debt": 9000000.0,
+      "industry": 2149884.587730067,
+      "net_worth": 7787760,
+      "revenue": 15947740.77303283,
+      "trains": 64,
+      "year": 1871
+    },
+    {
+      "cash": 3256477.427384575,
+      "costs": 8623790.327493623,
+      "debt": 10000000.0,
+      "industry": 1837522.857401723,
+      "net_worth": 6445318,
+      "revenue": 14376166.741679057,
+      "trains": 60,
+      "year": 1872
+    },
+    {
+      "cash": 3168789.3174010357,
+      "costs": 7983759.530298963,
+      "debt": 9500000.0,
+      "industry": 1822809.8739285488,
+      "net_worth": 5879122,
+      "revenue": 12857671.420315325,
+      "trains": 60,
+      "year": 1873
+    },
+    {
+      "cash": 4954749.264381215,
+      "costs": 7211913.458013162,
+      "debt": 6500000.0,
+      "industry": 1951755.4833623841,
+      "net_worth": 6881340,
+      "revenue": 14277873.404993206,
+      "trains": 60,
+      "year": 1874
+    },
+    {
+      "cash": 5313551.2905447865,
+      "costs": 2941791.8524918705,
+      "debt": 5500000.0,
+      "industry": 1066792.395989418,
+      "net_worth": 7062553,
+      "revenue": 6906781.878655404,
+      "trains": 60,
+      "year": 1875
+    }
+  ]
+}
