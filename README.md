@@ -4,7 +4,7 @@ Games of *Railroad Tycoon 3* that a computer player won, to watch for yourself, 
 
 The player is the bot of [rt3engine](https://github.com/diegoami/rt3engine), an open engine that plays *Railroad Tycoon 3* from your own copy of the game. The bot is an ordinary program, not a language model. It plays mostly by what a person sees in the window: the goals, prices, towns, industries and its own books. A check of 27 December found two things it reads that the window does not show a person: how many travellers want to go to each town, with their fares, before a line leads there; and the exact minutes and fuel of every locomotive over a line that is not laid yet. It also knows some numbers of the rules, such as how long passengers wait. What these are worth is being measured.
 
-**23 of the 32 scenarios are won in gold here.**
+**23 of the 32 scenarios are won in gold here**, five of them in a way that the original does not allow ([below](#the-wins)).
 
 ## Watch a win
 
@@ -62,7 +62,7 @@ Every one was played again with a later engine (a2c775a, 27 December 2026) and c
 
 **Not won in gold by this bot:** California Island, Coast to Coast, East of Mississippi, Germany, Japan Trembles, Orient Express, Pacific NW, Poland, Tex-Mex. The list is kept up to date in [an issue of rt3engine](https://github.com/diegoami/rt3engine/issues/657).
 
-**Is a win here a win in the original?** The first three years of a win of *Crossing the Alps* were laid by hand in the original game, and the money came out alike. Later years were not tried, and a short line between two near towns still earns more here than there.
+**Is a win here a win in the original?** Not always. **Five of these wins could not be had in the original as they were played:** *Central Pacific*, *Chicago to New York*, *Crossing the Alps*, *Dutchlantis* and *Rhodes Unfinished*. There every new track and station has to join the company's own once it has any, and this engine did not refuse a station that stands apart, so the bot built two stations first and the line between them. Found on 27 December 2026 in the running original; the rule and the bot's way of building are being put right, and the five will be played again. For the others: the first three years of the *Crossing the Alps* win were laid by hand in the original, and the money came out alike. With twelve games of the original no difference is shown any more on the short line between near towns that once seemed 41 % richer here. Playing a whole win in the original is being worked on.
 
 ## What is in a recording
 
