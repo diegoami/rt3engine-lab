@@ -66,7 +66,7 @@ Every one was played again with a later engine (a2c775a, 27 December 2026) and c
 
 ## A win in the original game
 
-**[Crossing the Alps, year by year](guides/crossing-the-alps.md)**: how the bot's plan won gold in the original *Railroad Tycoon 3* 1.05, in one go, from January 1875 to June 1896, and how to follow it yourself. A script gave the orders and adapted them, since farms and houses stand elsewhere in each new game. The guide says what is the bot's and what is ours. **It does not always win:** with the same script unchanged, one of three fresh starts won, and two companies were lost.
+**[Crossing the Alps, year by year](guides/crossing-the-alps.md)**: how the bot's plan won gold in the original *Railroad Tycoon 3* 1.05, in one go, from January 1875 to June 1896, and how to follow it yourself. A script gave the orders and adapted them, since farms and houses stand elsewhere in each new game. The guide says what is the bot's and what is ours. **How sure is it?** The script of the guide won one of three fresh starts; in the other two the shareholders dismissed the chairman. A mended script then won all three of its fresh starts: April 1901, October 1907 and May 1910, the last of them continued by hand from its own saves without any order but closing a window. Six starts are few, so this is no rate.
 
 ## What is in a recording
 
