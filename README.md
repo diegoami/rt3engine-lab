@@ -64,6 +64,10 @@ Every one was played again with a later engine (a2c775a, 27 December 2026) and c
 
 **Is a win here a win in the original?** Not always. **Five of these wins could not be had in the original as they were played:** *Central Pacific*, *Chicago to New York*, *Crossing the Alps*, *Dutchlantis* and *Rhodes Unfinished*. There every new track and station has to join the company's own once it has any, and this engine did not refuse a station that stands apart, so the bot built two stations first and the line between them. Found on 27 December 2026 in the running original; the rule and the bot's way of building are being put right, and the five will be played again. For the others: the first three years of the *Crossing the Alps* win were laid by hand in the original, and the money came out alike. With twelve games of the original no difference is shown any more on the short line between near towns that once seemed 41 % richer here. Playing a whole win in the original is being worked on.
 
+## A win in the original game
+
+**[Crossing the Alps, year by year](guides/crossing-the-alps.md)**: how the bot's plan won gold in the original *Railroad Tycoon 3* 1.05, in one go, from January 1875 to June 1896, and how to follow it yourself. A script gave the orders and adapted them, since farms and houses stand elsewhere in each new game. The guide says what is the bot's and what is ours. **It does not always win:** with the same script unchanged, one of three fresh starts won, and two companies were lost.
+
 ## What is in a recording
 
 | File | What it holds |
