@@ -10,11 +10,11 @@ The plan is the bot's. A script played it in the original program in one go, fro
 
 ## Three ways to use it
 
-- **Watch the gold.** Load `Alps Gold 1896 June`, let the game run and build nothing. The newspaper reports that Milan and Zurich are connected, and the medal follows within days.
+- **Watch the gold.** In the game, click Single Player, then Load Campaign, choose `Alps Gold 1896 June 105` and click Start. Build nothing. The medal follows at once.
 - **Look.** Load any year and read the same year below. The railway does not grow by itself, because the bot's orders came from outside the game.
 - **Play it yourself.** Load any year and build what comes next here. Or start the map anew and follow the steps. In a new game the houses and works stand elsewhere, so look for similar works and choose your own spots for the stations. Your prices will differ too.
 
-The saves go into the folder `Saved Games` inside your game's folder. They hold the original's own map, so they are not in this public repository. Without them, use the guide as a plan to follow.
+The saves go into the folder `Saved Games` inside your game's folder. You find them under Single Player, Load Campaign, not under Load Scenario. If a save starts running, the Pause key stops the clock. The saves hold the original's own map, so they are not in this public repository. Without them, use the guide as a plan to follow.
 
 ## The years
 
@@ -86,7 +86,7 @@ The saves go into the folder `Saved Games` inside your game's folder. They hold 
 
 *Load `Alps Gold 1896`.* Our script now bought large works and waited too long. The weapons were there, and only Zurich was missing. **You can do better here:** lay Rottweil–Zurich as soon as you have the money.
 
-*Load `Alps Gold 1896 June`.* The right to build in Switzerland cost $500,000, and Rottweil–Zurich $1,055,000. All four cities are joined, and six days later comes the gold.
+*Load `Alps Gold 1896 June 105`.* The right to build in Switzerland cost $500,000, and Rottweil–Zurich $1,055,000. All four cities are joined, and six days later comes the gold.
 
 **Why the long way round:** in its own game the bot goes from Milan over Chur. In a test in the original, Milan–Chur alone would have cost $3,558,000.
 

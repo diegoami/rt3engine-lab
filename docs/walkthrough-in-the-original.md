@@ -42,7 +42,7 @@ Starts 1 and 2 are not in the table, because the script was tuned on them. Among
 | A. Give the orders to the original program directly | **Works.** All results above were won this way |
 | A. The same in OpenRT3 | **Not here.** It builds with a free compiler, but crashes at the start |
 | B. Steer the mouse and keys | Not tried. It would need the same adapting plan, and be slower |
-| C. A saved game | **Works.** The original saves the railways of way A, and they load like any other save. Writing a save from rt3engine's own state was not tried |
+| C. A saved game | **Works.** The original saves the railways of way A, and they load from the game's own menu, under Load Campaign. Writing a save from rt3engine's own state was not tried |
 | D. A guide for a person | **Written**, for *Crossing the Alps*. Nobody has followed it by hand yet |
 
 ### A. Orders given to the original
