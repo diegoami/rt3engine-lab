@@ -4,7 +4,9 @@ Games of *Railroad Tycoon 3* that a computer player won, to watch for yourself, 
 
 The player is the bot of [rt3engine](https://github.com/diegoami/rt3engine), an open engine that plays *Railroad Tycoon 3* from your own copy of the game. The bot is an ordinary program, not a language model. It plays mostly by what a person sees in the window: the goals, prices, towns, industries and its own books. A check of 27 December found two things it reads that the window does not show a person: how many travellers want to go to each town, with their fares, before a line leads there; and the exact minutes and fuel of every locomotive over a line that is not laid yet. It also knows some numbers of the rules, such as how long passengers wait. What these are worth is being measured.
 
-**23 of the 32 scenarios are won in gold here**, five of them in a way that the original does not allow ([below](#the-wins)).
+**23 of the 32 scenarios are won in gold in rt3engine**, five of them in a way that the original does not allow ([below](#the-wins)).
+
+> **What this does not say:** that the bot plays as well in the original game. rt3engine is a rebuilt game, and these wins are wins *in it*. In the original, a script that follows the bot's plan has won gold on two scenarios, *Crossing the Alps* and *Britain*, in a few starts ([how sure that is](#a-win-in-the-original-game)); the other 21 are unchecked there. The bot itself has not yet played the original. A test of that is being built, in our fork [OpenRT3_Lab](https://github.com/diegoami/OpenRT3_Lab): the same bot, the same kind of start, many games in each, judged by conditions written down before the first is played ([rt3engine#737](https://github.com/diegoami/rt3engine/issues/737)). Until then read every win and rate here as "in rt3engine".
 
 ## Watch a win
 
@@ -30,7 +32,7 @@ The game's data has to be the same as what the bot played on (English 1.05, as s
 
 ## The wins
 
-The earliest recorded gold of each scenario. The last column says how often the newest bot wins it in gold, of ten fresh starts.
+The earliest recorded gold of each scenario. The last column says how often the bot of 27 December 2026 won it in gold in rt3engine, of ten fresh starts.
 
 | Scenario | Won in | Game number | Orders | Bot's version | Golds in 10 |
 | --- | --- | ---: | ---: | --- | ---: |
