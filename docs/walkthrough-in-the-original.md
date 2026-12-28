@@ -1,6 +1,6 @@
 # Can the bot's wins be shown in the original game?
 
-**Yes, for the two wins that were tried: the bot's plan wins gold in the original program. Its exact orders do not work there.** The original starts differently every time, so a script follows what each order meant, not its exact place and day. On *Crossing the Alps* it won with four of six fresh starts. *Britain* was won once, with repairs to the script on the way.
+**Yes, for the two wins that were tried: the bot's plan wins gold in the original program. Its exact orders do not work there.** The original starts differently every time, so a script follows what each order meant, not its exact place and day. On *Crossing the Alps* it won with four of six fresh starts. *Britain* was won once, with repairs to the script on the way. Three fresh starts without repairs gave one silver and two losses.
 
 This was tried on 27 December 2026 with the original program, English 1.05, and the community's 1.06, under Wine on Linux. Nothing was tried on Windows. Of the 23 recorded wins, two were tried: *Crossing the Alps* and *Britain*.
 
@@ -108,7 +108,17 @@ The first offer is the bot's. The others are ours, raised after each refusal. Th
 
 **The branch that was lost** shows the danger of waiting again. There the script did not bid for the second rival, held about $5,000,000 for ten years, and the chairman was fired after 1854.
 
-Three fresh starts with an unchanged script are being played. Their result is not in this report yet.
+**Three fresh starts, script unchanged, version 1.05: no gold.**
+
+| Start | Result | Why |
+| --- | --- | --- |
+| 2 | Lost: the chairman was fired at the end of 1863 | Both rivals were bought by May 1850, but London and Edinburgh were never joined |
+| 3 | Silver, at the end of 1865 | The cities were joined in August 1844 and one rival was bought. The other refused three offers, and then our script's next bid was more than the company could pay |
+| 4 | Lost: the chairman was fired at the end of 1850 | Four times the script found no way to lay Preston–Dumfries, the last piece between London and Edinburgh |
+
+In start 2 the bot's plan itself had a hole. The recording counts on the railway of Birmingham & Northampton, which the bot bought. In this start other rivals had opened, so the stretch between Birmingham and Manchester was missing. The script ticked off all its lines and did not notice. In start 3 the copy of the game used for planning hung twice, and the game went on from its own saves. So one offer that had been refused in August 1841 was not made again that month, and the rival sold in August 1843 for the bot's own price of $75.
+
+So the script for *Britain* is not reliable. The one for *Crossing the Alps* is much further.
 
 ## What this means for the other wins
 
