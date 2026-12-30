@@ -1,0 +1,42 @@
+scenario	medal	date	seed	orders	state	golds	silvers	bronzes	games	older_gold	older_seed	older_bot	older_way_open_in_the_original
+Alternate USA	none					0	0	0	4				
+Argentina Opens Up	gold	May 1902	424	1978	3c610c5bddc377644db7a4b29662734e6007f555f61039489ddb4db458d96f77	3	1	0	4	June 1899	102	81b6df21	yes
+Britain	bronze	December 1865	423	1445	bcd790f8209abeba5bf5739c188b8f0679eb115b033a84df91e8121c7b95daa3	0	0	4	4	October 1843	45	bd15790a	yes
+British Isles	gold	December 1848	316	1306	c39a23388267510e525330544b70c8b2783d9340b6bd58b0a34e49d8d6c9b1bf	1	2	0	4	December 1844	52	6410d4b8	yes
+California Island	bronze	December 2080	421	510	11db182ea538c989256445f908686f67ada593406c2d0675a5ae3d83965b80cd	0	0	4	4				
+Central Pacific	gold	January 1873	424	539	2c7eefc1905d1a8c414c293f0f24f313aa04f59fe241c41ce1262a1d94168dea	1	2	0	4	January 1870	50	6410d4b8	no
+Chicago to New York	silver	December 1930	421	734	9414c27e247b93332be508a2a7a568de42be353b4be208af5fd303934d74e7ed	0	3	0	4	June 1927	45	bd15790a	no
+Coast to Coast	gold	March 1911	422	1154	3a8334a3877666f81450869946ee139aa57f33346645e75d79dfedd1abbdb37a	1	0	0	4				
+Crossing the Alps	silver	December 1910	421	730	356cff4e54e810225597245f4856be6ba4dae9199611c4d3462dd580fc82167d	0	4	0	4	November 1900	108	81b6df21	no
+Dutchlantis	bronze	December 2050	421	389	73aecb0ae95c599867fc9b1af79181d1194728ac282255c4e7d06f7c47f2d8e1	0	0	3	4	December 2049	105	81b6df21	no
+East Coast, USA	gold	April 1849	421	731	ea622b9dab4fd8fd5786e161969864e4982e3d19b8c701f154afd01941f75da2	3	0	1	4	July 1841	50	bd15790a	yes
+East of Mississippi	bronze	December 2015	424	3082	a5a9cc5cba7a08e49e55928b75d01d8dfff8b905fc93046cdeb71e807dbd93a3	0	0	1	4				
+Eastern Canada	gold	August 1915	422	1343	e22b59d331eed4b9920e8206bb70589e1e3bd9e0b9725e14db1a35b27d0d6fc8	1	0	0	4	February 1910	104	81b6df21	yes
+Eastern China	silver	December 1983	326	1806	2dfc655a01e2fab03167c5bfbc29c994fa183eeb93ebe40dc07ae45e9e16d5b2	0	1	0	4	July 1979	109	81b6df21	yes
+France	none					0	0	0	4				
+Germantown	gold	December 1874	424	2055	a655ded8f4af43de2b0a6437d636b72f25d30ac0f3b7dd118775101057aa4553	1	1	1	4	December 1872	53	6410d4b8	yes
+Germany	bronze	December 1902	421	3196	63f1cf5f90985ed452b22363fa0242bca563f9fa41f57097b8c6bf1e9f5652d7	0	0	4	4				
+Go West!													
+Greenland Growing	none					0	0	0	4				
+Ireland	gold	December 1890	423	1674	f4beb35ebb61e86c05c91ba1953740e71df94845fc609edb4be7168e0c01c8bc	4	0	0	4	December 1890	10	024a7a67	yes
+Italy	gold	January 1968	423	1392	498bbe913c3034bcc5b585c5ce8220ee50673ca558c8fd5ab9e55493e57e95b2	2	2	0	4	November 1965	110	81b6df21	yes
+Japan Trembles	bronze	December 1985	301	928	157423f61233ffe88f8ee0ebb5b722906050dd28933d0538c75f0218e0ec6164	0	0	3	4				
+Louisiana	gold	May 1894	421	1875	84d0398faf66159f72f6af28959aa3492a5ef0b8e0240428288d949485dd11db	3	0	0	4	December 1894	103	81b6df21	yes
+Mexico	none					0	0	0	4				
+Mississippi Valley	silver	December 1925	424	2916	456727ae06cf97050728e8593dfa6c88f16902f614663692a07837700fff4c94	0	1	0	4	July 1923	7	024a7a67	yes
+New Beginnings	gold	September 2021	423	1386	c17e243a8682239e5944fe399928c9b15fdf65e0a16a4bd2056b370bbef7ae62	1	3	0	4	September 2018	109	81b6df21	yes
+Orient Express	none					0	0	0	4				
+Pacific Coastal	gold	September 1980	423	2267	09d2e8283b43351f7d2ac6d5a67ae99e731bd638ed6d3dcedfa30d64bf0567d2	3	0	1	4				
+Pacific NW	none					0	0	0	4				
+Poland	none					0	0	0	4				
+Rhodes Unfinished	silver	July 1929	422	532	7375556ecbe6addf9b6ac77ed914ab94deaf5d85a4412607237aff14412688ea	0	1	0	4	October 1926	108	81b6df21	no
+Russia	gold	February 1878	421	1844	26132440cc6d6d1d34a6a2e332366ca178c777bd2ea6ad5f4a4f8d90247104c2	1	2	1	4	May 1875	49	6410d4b8	yes
+South East Australia	silver	December 1975	422	1597	a4b7f2098469c7844d405ed1a9f241c916a721ae25052c1f4e8802c405470eec	0	3	0	4	December 1971	107	81b6df21	yes
+South East USA	silver	January 1850	421	866	7b445c100f5757d0e398e8eeeaff3d552743afec88586cc70d4fb5b562ceb2c2	0	3	1	4	August 1845	11	024a7a67	yes
+Southern Pacific	none					0	0	0	4				
+Spanish Mainline	gold	December 1901	422	1915	4c1bc60d5e834fae78f6838bdd0e05c79d078594668eb328c92cc8526626ada4	1	0	0	4	December 1894	105	81b6df21	yes
+State of Germany	none					0	0	0	4				
+Tex-Mex	bronze	December 2018	421	2043	7cc02870e56afe786ccafd13b8fe7205156476a9cc106dd360699d1b0e888042	0	0	4	4				
+Texas Tea	gold	July 1916	422	1662	e1accd3f73e009adc69b5a93d126769475f066fdf848c77b86a1d351546e0c28	1	0	0	4	December 1917	45	bd15790a	yes
+Third Republic	gold	July 1884	421	641	3fad853d34d9fe0e49377491f7cfaf75a3012ade6ac8a003aa3ec43c80271e87	4	0	0	4	February 1883	105	81b6df21	yes
+War Effort													

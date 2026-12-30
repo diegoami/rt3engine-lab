@@ -1,0 +1,471 @@
+{
+  "boot": {
+    "bridges": 3,
+    "build_bars": 1,
+    "city_bonus": 1,
+    "costs": 1,
+    "events": 3,
+    "express": 1,
+    "freight": 5,
+    "industry": 1,
+    "level": 1,
+    "map": "California Island",
+    "map_sha256": "ffe7ca29037335f699d8813cf2e493f6f03e60ad83fcf5f66adb963c3692ae60",
+    "market": 1,
+    "money": 5,
+    "months": 1200,
+    "obstacles": 1,
+    "opening": 2,
+    "pull": 1,
+    "rules": 11,
+    "saved_consist": false,
+    "saved_route": false,
+    "seed": 421,
+    "services": 1,
+    "shared_track": 1,
+    "standing": 1,
+    "stations": [],
+    "territories": 1,
+    "towns": 2,
+    "trains": 9,
+    "weather": 1
+  },
+  "configuration": {
+    "binary_sha256": "0633110623c984e93ac9d2b052dd2259e4047c2a0b164bb835d01911c32b75ac",
+    "bot": 10,
+    "cars": null,
+    "computer_players": 0,
+    "content": "rt3-content/v1:77cbf4f10b80278002890dcf5ee83c34457b08f7832fd36db58a621750925bc6",
+    "controller": "objective",
+    "git_commit": null,
+    "locomotive": null,
+    "map": "California Island",
+    "map_sha256": "ffe7ca29037335f699d8813cf2e493f6f03e60ad83fcf5f66adb963c3692ae60",
+    "months": 1200,
+    "ordinary": false,
+    "preferred_answer": null,
+    "profile": "vanilla-105",
+    "schema": 1,
+    "seed": 421,
+    "trains": null
+  },
+  "decisions_sha256": "2cfd109eddd21dc4b805cf6f0c597f184b2efd2a6ed307bac47d0967f70e72a0",
+  "finish": {
+    "book_value": 37233157.02414819,
+    "cash": 2167068.068620094,
+    "city_bonuses": {
+      "dollars": 0,
+      "offered": 0,
+      "paid": 0
+    },
+    "company_lost_on": null,
+    "date": "January 2081",
+    "debt": 8500000.0,
+    "first_train": 0,
+    "lifetime_costs": 57433178.62499139,
+    "lifetime_revenue": 99821248.75397182,
+    "objectives": {
+      "bronze": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "Fortune of your own $7,470K of $1M"
+          },
+          {
+            "met": true,
+            "text": "16 of 7 towns joined"
+          }
+        ],
+        "first_year": 2080,
+        "judged": true,
+        "last_year": 2080
+      },
+      "gold": {
+        "checks_at_finish": [
+          {
+            "met": false,
+            "text": "Fortune of your own $7,470K of $20M"
+          },
+          {
+            "met": true,
+            "text": "16 of 16 towns joined"
+          }
+        ],
+        "first_year": null,
+        "judged": true,
+        "last_year": null
+      },
+      "silver": {
+        "checks_at_finish": [
+          {
+            "met": false,
+            "text": "Fortune of your own $7,470K of $10M"
+          },
+          {
+            "met": true,
+            "text": "16 of 12 towns joined"
+          }
+        ],
+        "first_year": 2080,
+        "judged": true,
+        "last_year": 2080
+      }
+    },
+    "orders": 510,
+    "outcome_date": "December 2080",
+    "personal_net_worth": 7470215,
+    "result": "bronze",
+    "scenario": "bronze in December 2080",
+    "simulated_years": 31.0,
+    "standings": null,
+    "state_sha256": "11db182ea538c989256445f908686f67ada593406c2d0675a5ae3d83965b80cd",
+    "stations": {
+      "built": 17,
+      "cost_without_a_line": 0.0,
+      "left_behind": 0,
+      "without_a_line": 0
+    },
+    "tested_award_player": {
+      "event": 3,
+      "human": true,
+      "id": 1
+    },
+    "tick": 11160,
+    "unsupported_event_effects": {}
+  },
+  "folder": "f5b4a8e69cb8f219543e86334103227fbd394517cad5a6e05442b478d7745acc-recorded",
+  "guide_sha256": "185e7b5aa840fc7da618c9bb9fb54b5cb08207814458fc7c66abf19fafd52a80",
+  "id": "f5b4a8e69cb8f219543e86334103227fbd394517cad5a6e05442b478d7745acc",
+  "opening": {
+    "active_rivals": 0,
+    "cash": 2200000.0,
+    "date": "January 2050",
+    "personal_net_worth": 200000,
+    "stations": 0,
+    "trains": 0
+  },
+  "resumed": false,
+  "schema": 1,
+  "timing_s": {
+    "loading": 1.178496104,
+    "persistence": 25.340466786,
+    "simulation": 13.683516392,
+    "strategy": 116.868021999,
+    "total": 176.117349013,
+    "verification": 18.996281348
+  },
+  "verified": true,
+  "walkthrough_eligible": true,
+  "years": [
+    {
+      "cash": 558494.7457004059,
+      "costs": 80788.09925899687,
+      "debt": 0.0,
+      "industry": 293137.05785002786,
+      "net_worth": 283189,
+      "revenue": 532599.8449594028,
+      "trains": 1,
+      "year": 2050
+    },
+    {
+      "cash": 439011.21859931276,
+      "costs": 124685.3188128401,
+      "debt": 0.0,
+      "industry": 373717.8848513944,
+      "net_worth": 350418,
+      "revenue": 494801.78255647316,
+      "trains": 1,
+      "year": 2051
+    },
+    {
+      "cash": 450362.93723883637,
+      "costs": 177997.95681784247,
+      "debt": 500000.0,
+      "industry": 418331.5339168388,
+      "net_worth": 402275,
+      "revenue": 564149.6708797296,
+      "trains": 1,
+      "year": 2052
+    },
+    {
+      "cash": 141700.58455069654,
+      "costs": 175202.24448316527,
+      "debt": 500000.0,
+      "industry": 480712.113982067,
+      "net_worth": 443608,
+      "revenue": 527029.2149342156,
+      "trains": 1,
+      "year": 2053
+    },
+    {
+      "cash": 348824.5643862434,
+      "costs": 330519.77177209815,
+      "debt": 500000.0,
+      "industry": 479243.75008176593,
+      "net_worth": 346255,
+      "revenue": 479243.75008176593,
+      "trains": 0,
+      "year": 2054
+    },
+    {
+      "cash": 233495.17345582895,
+      "costs": 132844.63060888904,
+      "debt": 500000.0,
+      "industry": 414924.96443280764,
+      "net_worth": 367554,
+      "revenue": 510315.2417765581,
+      "trains": 1,
+      "year": 2055
+    },
+    {
+      "cash": 264857.1173684207,
+      "costs": 158345.46023150918,
+      "debt": 500000.0,
+      "industry": 501426.67980938405,
+      "net_worth": 517266,
+      "revenue": 588907.4049070412,
+      "trains": 1,
+      "year": 2056
+    },
+    {
+      "cash": 428785.5293332069,
+      "costs": 165753.6870512464,
+      "debt": 500000.0,
+      "industry": 541251.251664958,
+      "net_worth": 615767,
+      "revenue": 594482.0944383959,
+      "trains": 1,
+      "year": 2057
+    },
+    {
+      "cash": 505034.8475764604,
+      "costs": 182274.39494832978,
+      "debt": 500000.0,
+      "industry": 650220.3179889452,
+      "net_worth": 778944,
+      "revenue": 793323.7086139452,
+      "trains": 1,
+      "year": 2058
+    },
+    {
+      "cash": 563846.4285243739,
+      "costs": 192337.45019718492,
+      "debt": 500000.0,
+      "industry": 675499.0401325263,
+      "net_worth": 842999,
+      "revenue": 755549.0269489298,
+      "trains": 1,
+      "year": 2059
+    },
+    {
+      "cash": 584547.2277351022,
+      "costs": 205505.23509629047,
+      "debt": 500000.0,
+      "industry": 729800.1382498909,
+      "net_worth": 1104003,
+      "revenue": 847806.0327811381,
+      "trains": 1,
+      "year": 2060
+    },
+    {
+      "cash": 665677.3245829683,
+      "costs": 221208.23158291215,
+      "debt": 500000.0,
+      "industry": 1039806.3749090498,
+      "net_worth": 1381804,
+      "revenue": 1116338.324616081,
+      "trains": 1,
+      "year": 2061
+    },
+    {
+      "cash": 1635540.1369337805,
+      "costs": 494994.19821423804,
+      "debt": 3000000.0,
+      "industry": 1211885.5218565576,
+      "net_worth": 2960952,
+      "revenue": 3153320.002935661,
+      "trains": 7,
+      "year": 2062
+    },
+    {
+      "cash": 1947202.5229080624,
+      "costs": 1137060.0502636894,
+      "debt": 1500000.0,
+      "industry": 1364719.679463069,
+      "net_worth": 6990532,
+      "revenue": 8018922.413349792,
+      "trains": 12,
+      "year": 2063
+    },
+    {
+      "cash": 864244.8788769734,
+      "costs": 2060625.3706608904,
+      "debt": 2000000.0,
+      "industry": 1502069.8720155451,
+      "net_worth": 7041878,
+      "revenue": 3753580.532171797,
+      "trains": 12,
+      "year": 2064
+    },
+    {
+      "cash": 1541315.1313874456,
+      "costs": 4312288.038842775,
+      "debt": 3000000.0,
+      "industry": 1524840.0920734815,
+      "net_worth": 4543568,
+      "revenue": 2873758.2776203565,
+      "trains": 6,
+      "year": 2065
+    },
+    {
+      "cash": 786563.117334005,
+      "costs": 2321340.994743621,
+      "debt": 3000000.0,
+      "industry": 1467717.1760027055,
+      "net_worth": 2445866,
+      "revenue": 2656588.9806901924,
+      "trains": 6,
+      "year": 2066
+    },
+    {
+      "cash": 1372198.5534854496,
+      "costs": 1007713.4783834331,
+      "debt": 3500000.0,
+      "industry": 1595771.6826742422,
+      "net_worth": 2991103,
+      "revenue": 2608808.91057951,
+      "trains": 7,
+      "year": 2067
+    },
+    {
+      "cash": 831446.4152906167,
+      "costs": 1494892.1169461012,
+      "debt": 4500000.0,
+      "industry": 1602677.8600531425,
+      "net_worth": 3882740,
+      "revenue": 2807579.9831000194,
+      "trains": 9,
+      "year": 2068
+    },
+    {
+      "cash": 1512946.2214439975,
+      "costs": 1481301.278031608,
+      "debt": 5000000.0,
+      "industry": 1582615.1817725673,
+      "net_worth": 4358990,
+      "revenue": 2792961.0907080993,
+      "trains": 8,
+      "year": 2069
+    },
+    {
+      "cash": 682325.1431082926,
+      "costs": 1538240.2722255643,
+      "debt": 5000000.0,
+      "industry": 1531897.1635858938,
+      "net_worth": 4154413,
+      "revenue": 2364259.2199824005,
+      "trains": 10,
+      "year": 2070
+    },
+    {
+      "cash": 1071331.5946286623,
+      "costs": 1881216.5107167773,
+      "debt": 5500000.0,
+      "industry": 1710039.058665067,
+      "net_worth": 4606862,
+      "revenue": 2980622.9513652474,
+      "trains": 9,
+      "year": 2071
+    },
+    {
+      "cash": 1817861.9094966121,
+      "costs": 1377270.1476919726,
+      "debt": 5500000.0,
+      "industry": 1871843.694264613,
+      "net_worth": 5724096,
+      "revenue": 3321000.484303683,
+      "trains": 10,
+      "year": 2072
+    },
+    {
+      "cash": 2461474.356725615,
+      "costs": 2637515.6723006107,
+      "debt": 7000000.0,
+      "industry": 2166386.5775374398,
+      "net_worth": 5445576,
+      "revenue": 3782347.1195296496,
+      "trains": 10,
+      "year": 2073
+    },
+    {
+      "cash": 1496289.7837559963,
+      "costs": 2357247.6103231795,
+      "debt": 8500000.0,
+      "industry": 2199265.249633763,
+      "net_worth": 8996625,
+      "revenue": 6866862.037353478,
+      "trains": 21,
+      "year": 2074
+    },
+    {
+      "cash": 2094243.6637784108,
+      "costs": 4231264.478474494,
+      "debt": 9500000.0,
+      "industry": 2128319.5707771443,
+      "net_worth": 9831595,
+      "revenue": 7017299.35849686,
+      "trains": 31,
+      "year": 2075
+    },
+    {
+      "cash": 1390305.0542693052,
+      "costs": 4287117.269014791,
+      "debt": 9500000.0,
+      "industry": 2133394.84346563,
+      "net_worth": 11147147,
+      "revenue": 7807470.65950565,
+      "trains": 39,
+      "year": 2076
+    },
+    {
+      "cash": 1299626.054232491,
+      "costs": 5806880.952466987,
+      "debt": 9500000.0,
+      "industry": 2333678.9869761914,
+      "net_worth": 11991085,
+      "revenue": 9369246.952430248,
+      "trains": 40,
+      "year": 2077
+    },
+    {
+      "cash": 1561843.7005109638,
+      "costs": 6639623.021300584,
+      "debt": 9500000.0,
+      "industry": 2627000.458365895,
+      "net_worth": 10435175,
+      "revenue": 6829040.689322948,
+      "trains": 37,
+      "year": 2078
+    },
+    {
+      "cash": 2158674.1795285027,
+      "costs": 5669978.976634197,
+      "debt": 9500000.0,
+      "industry": 2464053.162366204,
+      "net_worth": 8612458,
+      "revenue": 6867253.414441377,
+      "trains": 37,
+      "year": 2079
+    },
+    {
+      "cash": 2167068.068620094,
+      "costs": 4549145.706894569,
+      "debt": 8500000.0,
+      "industry": 1933845.2880638167,
+      "net_worth": 7470215,
+      "revenue": 6145779.578591168,
+      "trains": 37,
+      "year": 2080
+    }
+  ]
+}

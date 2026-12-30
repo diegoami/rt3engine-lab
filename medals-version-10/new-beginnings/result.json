@@ -1,0 +1,479 @@
+{
+  "boot": {
+    "bridges": 3,
+    "city_bonus": 1,
+    "costs": 1,
+    "events": 3,
+    "express": 1,
+    "freight": 5,
+    "industry": 1,
+    "level": 1,
+    "map": "New Beginnings",
+    "map_sha256": "aa112d9a3ed328d22b1ad40ba8b0b2604bf7e87a58b97786e853535b1831846d",
+    "market": 1,
+    "money": 5,
+    "months": 1200,
+    "obstacles": 1,
+    "opening": 2,
+    "pull": 1,
+    "rivals": 12,
+    "rules": 11,
+    "saved_consist": false,
+    "saved_route": false,
+    "seed": 423,
+    "services": 1,
+    "shared_track": 1,
+    "standing": 1,
+    "stations": [],
+    "territories": 1,
+    "towns": 2,
+    "trains": 9,
+    "weather": 1
+  },
+  "configuration": {
+    "binary_sha256": "0633110623c984e93ac9d2b052dd2259e4047c2a0b164bb835d01911c32b75ac",
+    "bot": 10,
+    "cars": null,
+    "computer_players": 0,
+    "content": "rt3-content/v1:77cbf4f10b80278002890dcf5ee83c34457b08f7832fd36db58a621750925bc6",
+    "controller": "objective",
+    "git_commit": null,
+    "locomotive": null,
+    "map": "New Beginnings",
+    "map_sha256": "aa112d9a3ed328d22b1ad40ba8b0b2604bf7e87a58b97786e853535b1831846d",
+    "months": 1200,
+    "ordinary": false,
+    "preferred_answer": null,
+    "profile": "vanilla-105",
+    "schema": 1,
+    "seed": 423,
+    "trains": null
+  },
+  "decisions_sha256": "7093443cbce7d0f2c29bbaa8941f31bd3b9df4fcb484bf1d570c4b29ec512d1c",
+  "finish": {
+    "book_value": 89380778.3399995,
+    "cash": 11904607.339999493,
+    "city_bonuses": {
+      "dollars": 0,
+      "offered": 0,
+      "paid": 0
+    },
+    "company_lost_on": null,
+    "date": "October 2021",
+    "debt": 0.0,
+    "first_train": 72,
+    "lifetime_costs": 113447523.49694867,
+    "lifetime_revenue": 238953502.0131879,
+    "objectives": {
+      "bronze": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "Paris to Berlin"
+          },
+          {
+            "met": true,
+            "text": "Fortune of your own $26,070K of $5M"
+          }
+        ],
+        "first_year": 2021,
+        "judged": true,
+        "last_year": null
+      },
+      "gold": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "Paris to Berlin"
+          },
+          {
+            "met": true,
+            "text": "Paris to London"
+          },
+          {
+            "met": true,
+            "text": "Fortune of your own $26,070K of $25M"
+          }
+        ],
+        "first_year": null,
+        "judged": true,
+        "last_year": null
+      },
+      "silver": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "Paris to Berlin"
+          },
+          {
+            "met": true,
+            "text": "Paris to London"
+          },
+          {
+            "met": true,
+            "text": "Fortune of your own $26,070K of $10M"
+          }
+        ],
+        "first_year": 2021,
+        "judged": true,
+        "last_year": null
+      }
+    },
+    "orders": 1386,
+    "outcome_date": "September 2021",
+    "personal_net_worth": 26069599,
+    "result": "gold",
+    "scenario": "gold in September 2021",
+    "simulated_years": 30.75,
+    "standings": null,
+    "state_sha256": "c17e243a8682239e5944fe399928c9b15fdf65e0a16a4bd2056b370bbef7ae62",
+    "stations": {
+      "built": 35,
+      "cost_without_a_line": 0.0,
+      "left_behind": 0,
+      "without_a_line": 0
+    },
+    "tested_award_player": {
+      "event": 1,
+      "human": true,
+      "id": 1
+    },
+    "tick": 11070,
+    "unsupported_event_effects": {}
+  },
+  "folder": "f7bb8f63e8408dd672f75533c0eeeee12192678852c949c5a528164a677427c0-recorded",
+  "guide_sha256": "bea8db9794be50af06583d38fa97f73996df59d7fba399f0147cf957a8829306",
+  "id": "f7bb8f63e8408dd672f75533c0eeeee12192678852c949c5a528164a677427c0",
+  "opening": {
+    "active_rivals": 0,
+    "cash": 2720000.0,
+    "date": "January 1991",
+    "personal_net_worth": 250000,
+    "stations": 0,
+    "trains": 0
+  },
+  "resumed": false,
+  "schema": 1,
+  "timing_s": {
+    "loading": 1.621357514,
+    "persistence": 65.297709462,
+    "simulation": 38.439295698,
+    "strategy": 141.175293535,
+    "total": 283.811073958,
+    "verification": 37.143682377
+  },
+  "verified": true,
+  "walkthrough_eligible": true,
+  "years": [
+    {
+      "cash": 302834.41159782937,
+      "costs": 14320.664332283091,
+      "debt": 0.0,
+      "industry": 802155.0759301124,
+      "net_worth": 349127,
+      "revenue": 802155.0759301124,
+      "trains": 0,
+      "year": 1991
+    },
+    {
+      "cash": 359440.8618230878,
+      "costs": 96526.63998270992,
+      "debt": 0.0,
+      "industry": 868733.0924967864,
+      "net_worth": 478276,
+      "revenue": 868733.0924967875,
+      "trains": 0,
+      "year": 1992
+    },
+    {
+      "cash": 344780.94866805524,
+      "costs": 101774.07150683583,
+      "debt": 0.0,
+      "industry": 1062514.1598776826,
+      "net_worth": 675399,
+      "revenue": 1062514.1598776823,
+      "trains": 0,
+      "year": 1993
+    },
+    {
+      "cash": 564414.3335193038,
+      "costs": 350337.3664908197,
+      "debt": 3000000.0,
+      "industry": 1729570.742186794,
+      "net_worth": 990094,
+      "revenue": 1729570.742186795,
+      "trains": 0,
+      "year": 1994
+    },
+    {
+      "cash": 668585.4678611694,
+      "costs": 456338.0467135636,
+      "debt": 3500000.0,
+      "industry": 2339109.1795295505,
+      "net_worth": 1424613,
+      "revenue": 2339109.1795295514,
+      "trains": 0,
+      "year": 1995
+    },
+    {
+      "cash": 1658389.7771280436,
+      "costs": 625058.3988154768,
+      "debt": 4000000.0,
+      "industry": 2762262.70960823,
+      "net_worth": 1973312,
+      "revenue": 2762262.7096082307,
+      "trains": 0,
+      "year": 1996
+    },
+    {
+      "cash": 1655279.7619673754,
+      "costs": 830001.0381390967,
+      "debt": 3000000.0,
+      "industry": 3509531.549467683,
+      "net_worth": 2946081,
+      "revenue": 4481960.056547759,
+      "trains": 1,
+      "year": 1997
+    },
+    {
+      "cash": 1947269.778107064,
+      "costs": 914104.5491415467,
+      "debt": 3000000.0,
+      "industry": 4162915.901462879,
+      "net_worth": 3257588,
+      "revenue": 4708094.580540018,
+      "trains": 1,
+      "year": 1998
+    },
+    {
+      "cash": 2288420.22344563,
+      "costs": 1221676.3308517933,
+      "debt": 3000000.0,
+      "industry": 3845602.916449148,
+      "net_worth": 3753973,
+      "revenue": 5497895.809759688,
+      "trains": 2,
+      "year": 1999
+    },
+    {
+      "cash": 1924850.5597531311,
+      "costs": 1563168.2764122775,
+      "debt": 3000000.0,
+      "industry": 3709320.7559082545,
+      "net_worth": 4436458,
+      "revenue": 5513804.569995169,
+      "trains": 5,
+      "year": 2000
+    },
+    {
+      "cash": 1580434.804202145,
+      "costs": 2048071.2143299682,
+      "debt": 3000000.0,
+      "industry": 3916277.5040670633,
+      "net_worth": 5729883,
+      "revenue": 7716611.477089535,
+      "trains": 13,
+      "year": 2001
+    },
+    {
+      "cash": 1326232.3594149828,
+      "costs": 3101999.3765227078,
+      "debt": 4000000.0,
+      "industry": 2791301.188815657,
+      "net_worth": 6600111,
+      "revenue": 8929114.998874232,
+      "trains": 24,
+      "year": 2002
+    },
+    {
+      "cash": 1331419.9845155731,
+      "costs": 4603301.5638243,
+      "debt": 4500000.0,
+      "industry": 2392814.0976163,
+      "net_worth": 6126338,
+      "revenue": 6039623.20113194,
+      "trains": 22,
+      "year": 2003
+    },
+    {
+      "cash": 1304283.3695630266,
+      "costs": 4538693.429559294,
+      "debt": 4500000.0,
+      "industry": 2606273.0231027976,
+      "net_worth": 4864888,
+      "revenue": 5444476.829865493,
+      "trains": 16,
+      "year": 2004
+    },
+    {
+      "cash": 2921727.632457374,
+      "costs": 3675500.336151693,
+      "debt": 4500000.0,
+      "industry": 3103151.396226257,
+      "net_worth": 5975488,
+      "revenue": 7417741.609727234,
+      "trains": 21,
+      "year": 2005
+    },
+    {
+      "cash": 2486486.5781027335,
+      "costs": 3146650.3710044883,
+      "debt": 2500000.0,
+      "industry": 4087183.252074644,
+      "net_worth": 7432769,
+      "revenue": 7823809.371581465,
+      "trains": 21,
+      "year": 2006
+    },
+    {
+      "cash": 2570849.4781789086,
+      "costs": 3365068.112065457,
+      "debt": 2500000.0,
+      "industry": 3577101.9453691244,
+      "net_worth": 7409481,
+      "revenue": 6503831.036555618,
+      "trains": 20,
+      "year": 2007
+    },
+    {
+      "cash": 2299465.1281566825,
+      "costs": 3798379.4048957527,
+      "debt": 2500000.0,
+      "industry": 3873950.049746588,
+      "net_worth": 7761739,
+      "revenue": 6634395.079287618,
+      "trains": 19,
+      "year": 2008
+    },
+    {
+      "cash": 2397646.4873957275,
+      "costs": 3745869.83012259,
+      "debt": 2000000.0,
+      "industry": 3671458.20816046,
+      "net_worth": 7807491,
+      "revenue": 6654051.219879255,
+      "trains": 16,
+      "year": 2009
+    },
+    {
+      "cash": 2392919.5624493905,
+      "costs": 2938634.6552752852,
+      "debt": 500000.0,
+      "industry": 3629017.398663841,
+      "net_worth": 8970620,
+      "revenue": 7082907.7303287685,
+      "trains": 19,
+      "year": 2010
+    },
+    {
+      "cash": 2632542.9193232795,
+      "costs": 3330629.110327445,
+      "debt": 500000.0,
+      "industry": 3630028.116493441,
+      "net_worth": 10318816,
+      "revenue": 6700252.467201486,
+      "trains": 18,
+      "year": 2011
+    },
+    {
+      "cash": 2692065.647224902,
+      "costs": 3659361.1526800245,
+      "debt": 500000.0,
+      "industry": 4180217.4617585763,
+      "net_worth": 11704645,
+      "revenue": 8261052.871426538,
+      "trains": 24,
+      "year": 2012
+    },
+    {
+      "cash": 5142561.607046253,
+      "costs": 3647640.0599008873,
+      "debt": 500000.0,
+      "industry": 4572835.550728112,
+      "net_worth": 16409681,
+      "revenue": 9315135.958687097,
+      "trains": 27,
+      "year": 2013
+    },
+    {
+      "cash": 3510082.8037642115,
+      "costs": 5613760.127023429,
+      "debt": 500000.0,
+      "industry": 4786048.323863521,
+      "net_worth": 15904091,
+      "revenue": 12631930.323741466,
+      "trains": 41,
+      "year": 2014
+    },
+    {
+      "cash": 4005656.7182487133,
+      "costs": 6908894.6556060985,
+      "debt": 500000.0,
+      "industry": 4155832.517844513,
+      "net_worth": 17064017,
+      "revenue": 12987541.570090562,
+      "trains": 53,
+      "year": 2015
+    },
+    {
+      "cash": 3704866.049466816,
+      "costs": 8929919.16968014,
+      "debt": 1500000.0,
+      "industry": 4831199.449872658,
+      "net_worth": 15094831,
+      "revenue": 13316177.500898123,
+      "trains": 58,
+      "year": 2016
+    },
+    {
+      "cash": 1751567.1470266008,
+      "costs": 6897861.058223993,
+      "debt": 1500000.0,
+      "industry": 3789945.063926041,
+      "net_worth": 13674459,
+      "revenue": 11689205.155783981,
+      "trains": 60,
+      "year": 2017
+    },
+    {
+      "cash": 2018330.4439779364,
+      "costs": 7435220.025467709,
+      "debt": 1500000.0,
+      "industry": 4476687.614533648,
+      "net_worth": 15524215,
+      "revenue": 13322678.32852295,
+      "trains": 60,
+      "year": 2018
+    },
+    {
+      "cash": 3360719.5442583407,
+      "costs": 10524569.460813016,
+      "debt": 1500000.0,
+      "industry": 4389332.774105892,
+      "net_worth": 16436677,
+      "revenue": 16111588.54888621,
+      "trains": 60,
+      "year": 2019
+    },
+    {
+      "cash": 6653381.810314269,
+      "costs": 9146094.357103094,
+      "debt": 0.0,
+      "industry": 4794462.114003912,
+      "net_worth": 21169103,
+      "revenue": 19305550.574331105,
+      "trains": 57,
+      "year": 2020
+    },
+    {
+      "cash": 11904607.339999493,
+      "costs": 6218100.643984899,
+      "debt": 0.0,
+      "industry": 3885795.225916207,
+      "net_worth": 26069599,
+      "revenue": 15299726.182825416,
+      "trains": 57,
+      "year": 2021
+    }
+  ]
+}
