@@ -1,0 +1,462 @@
+{
+  "boot": {
+    "bridges": 3,
+    "city_bonus": 1,
+    "costs": 1,
+    "events": 3,
+    "express": 1,
+    "freight": 5,
+    "industry": 1,
+    "level": 1,
+    "map": "Texas Tea",
+    "map_sha256": "035d2ee49ee1848a50778f5392206935bedc3788462aa5faa422164ff3423044",
+    "market": 1,
+    "money": 5,
+    "months": 1200,
+    "obstacles": 1,
+    "opening": 2,
+    "pull": 1,
+    "rivals": 12,
+    "rules": 11,
+    "saved_consist": false,
+    "saved_route": false,
+    "seed": 422,
+    "services": 1,
+    "shared_track": 1,
+    "standing": 1,
+    "stations": [],
+    "territories": 1,
+    "towns": 2,
+    "trains": 10,
+    "weather": 1
+  },
+  "configuration": {
+    "binary_sha256": "f043044a4736a1f3a0f769f6ac507a6609d8b6a9e7e52fe5f93281c7f7f8dc19",
+    "bot": 11,
+    "cars": null,
+    "computer_players": 0,
+    "content": "rt3-content/v1:77cbf4f10b80278002890dcf5ee83c34457b08f7832fd36db58a621750925bc6",
+    "controller": "objective",
+    "git_commit": null,
+    "locomotive": null,
+    "map": "Texas Tea",
+    "map_sha256": "035d2ee49ee1848a50778f5392206935bedc3788462aa5faa422164ff3423044",
+    "months": 1200,
+    "ordinary": false,
+    "preferred_answer": null,
+    "profile": "vanilla-105",
+    "schema": 1,
+    "seed": 422,
+    "trains": null
+  },
+  "decisions_sha256": "175359107ea330779539d52d5157a88ed9b21d8e2be6ff8433467edd3a097320",
+  "finish": {
+    "book_value": 65063909.22496295,
+    "cash": 14636057.224962953,
+    "city_bonuses": {
+      "dollars": 0,
+      "offered": 1,
+      "paid": 0
+    },
+    "company_lost_on": null,
+    "date": "December 1915",
+    "debt": 0.0,
+    "first_train": 0,
+    "lifetime_costs": 113430192.99093062,
+    "lifetime_revenue": 209314596.91060287,
+    "objectives": {
+      "bronze": {
+        "checks_at_finish": [
+          {
+            "met": false,
+            "text": "Company cash $14,636K of $15M"
+          },
+          {
+            "met": true,
+            "text": "486 of 50 loads of oil"
+          }
+        ],
+        "first_year": 1918,
+        "judged": true,
+        "last_year": null
+      },
+      "gold": {
+        "checks_at_finish": [
+          {
+            "met": false,
+            "text": "Company cash $14,636K of $15M"
+          },
+          {
+            "met": true,
+            "text": "486 of 50 loads of oil"
+          },
+          {
+            "met": true,
+            "text": "87 of 30 loads of coffee from Mexico"
+          },
+          {
+            "met": true,
+            "text": "Fortune of your own $32,024K of $15M"
+          }
+        ],
+        "first_year": null,
+        "judged": true,
+        "last_year": null
+      },
+      "silver": {
+        "checks_at_finish": [
+          {
+            "met": false,
+            "text": "Company cash $14,636K of $15M"
+          },
+          {
+            "met": true,
+            "text": "486 of 50 loads of oil"
+          },
+          {
+            "met": true,
+            "text": "87 of 30 loads of coffee from Mexico"
+          }
+        ],
+        "first_year": 1918,
+        "judged": true,
+        "last_year": null
+      }
+    },
+    "orders": 1536,
+    "outcome_date": "November 1915",
+    "personal_net_worth": 32023576,
+    "result": "gold",
+    "scenario": "gold in November 1915",
+    "simulated_years": 27.916666666666668,
+    "standings": null,
+    "state_sha256": "e70261a4b36b2243b5da1cd15535c0121bfaef7a496be13f092ad2f7749af4d4",
+    "stations": {
+      "built": 28,
+      "cost_without_a_line": 0.0,
+      "left_behind": 0,
+      "without_a_line": 0
+    },
+    "tested_award_player": {
+      "event": 4,
+      "human": true,
+      "id": 1
+    },
+    "tick": 10050,
+    "track": {
+      "lines_beside_its_own": 0,
+      "miles_beside_its_own": 0.0,
+      "miles_laid": 2577.5
+    },
+    "unsupported_event_effects": {}
+  },
+  "folder": "424458da527843e3ed2bce2772a6e63610753c59e96ea624f1011cb29c12700c-recorded",
+  "id": "424458da527843e3ed2bce2772a6e63610753c59e96ea624f1011cb29c12700c",
+  "opening": {
+    "active_rivals": 0,
+    "cash": 1100000.0,
+    "date": "January 1888",
+    "personal_net_worth": 100000,
+    "stations": 0,
+    "trains": 0
+  },
+  "resumed": false,
+  "schema": 1,
+  "timing_s": {
+    "loading": 3.326531922,
+    "persistence": 89.920380563,
+    "simulation": 41.860909002,
+    "strategy": 103.344074905,
+    "total": 303.828855215,
+    "verification": 65.316146972
+  },
+  "verified": true,
+  "walkthrough_eligible": false,
+  "works": {
+    "loads_from_works": 2036.1,
+    "loads_to_works": 1447.7,
+    "stops": []
+  },
+  "years": [
+    {
+      "cash": 97191.52362292095,
+      "costs": 216219.86549809834,
+      "debt": 500000.0,
+      "industry": 4043.3461522689913,
+      "net_worth": 194953,
+      "revenue": 775268.3891210188,
+      "trains": 3,
+      "year": 1888
+    },
+    {
+      "cash": 252937.6737921105,
+      "costs": 545342.6475506361,
+      "debt": 2000000.0,
+      "industry": 108364.09568582976,
+      "net_worth": 306799,
+      "revenue": 946640.5683420803,
+      "trains": 4,
+      "year": 1889
+    },
+    {
+      "cash": 227544.43886212754,
+      "costs": 560167.5384787294,
+      "debt": 2000000.0,
+      "industry": 125478.90465348453,
+      "net_worth": 508748,
+      "revenue": 1451864.3104152032,
+      "trains": 9,
+      "year": 1890
+    },
+    {
+      "cash": 507258.1995219991,
+      "costs": 1043639.0957094016,
+      "debt": 3500000.0,
+      "industry": 135213.86808802327,
+      "net_worth": 996953,
+      "revenue": 2957102.8563692765,
+      "trains": 20,
+      "year": 1891
+    },
+    {
+      "cash": 630865.3423444727,
+      "costs": 1435778.3273562407,
+      "debt": 5000000.0,
+      "industry": 327168.4927617287,
+      "net_worth": 1409255,
+      "revenue": 3073063.4823857527,
+      "trains": 25,
+      "year": 1892
+    },
+    {
+      "cash": 1048424.673589929,
+      "costs": 2168827.986572715,
+      "debt": 6000000.0,
+      "industry": 432506.9924397522,
+      "net_worth": 1604981,
+      "revenue": 3339276.304085264,
+      "trains": 26,
+      "year": 1893
+    },
+    {
+      "cash": 1008213.5018096323,
+      "costs": 2046815.780239693,
+      "debt": 6500000.0,
+      "industry": 474820.55816642544,
+      "net_worth": 2117643,
+      "revenue": 4185979.6176146735,
+      "trains": 39,
+      "year": 1894
+    },
+    {
+      "cash": 750005.9787679453,
+      "costs": 2599276.8156999825,
+      "debt": 7500000.0,
+      "industry": 737359.3154854453,
+      "net_worth": 1642286,
+      "revenue": 3655138.2926583067,
+      "trains": 41,
+      "year": 1895
+    },
+    {
+      "cash": 759901.2038155422,
+      "costs": 2721105.733614158,
+      "debt": 9000000.0,
+      "industry": 885162.0972115616,
+      "net_worth": 1742353,
+      "revenue": 3963332.949506469,
+      "trains": 41,
+      "year": 1896
+    },
+    {
+      "cash": 965112.8990771982,
+      "costs": 2908854.3909543287,
+      "debt": 10000000.0,
+      "industry": 638541.8401222387,
+      "net_worth": 1824087,
+      "revenue": 4788338.086215988,
+      "trains": 55,
+      "year": 1897
+    },
+    {
+      "cash": 1232662.10937152,
+      "costs": 3204554.364704611,
+      "debt": 10000000.0,
+      "industry": 620838.9274158897,
+      "net_worth": 2348599,
+      "revenue": 5020970.538377799,
+      "trains": 54,
+      "year": 1898
+    },
+    {
+      "cash": 1308098.9138224607,
+      "costs": 3444770.358398039,
+      "debt": 10000000.0,
+      "industry": 602322.7944407836,
+      "net_worth": 2546468,
+      "revenue": 5232155.159797244,
+      "trains": 60,
+      "year": 1899
+    },
+    {
+      "cash": 752766.9476604726,
+      "costs": 3694164.099402871,
+      "debt": 10000000.0,
+      "industry": 501221.0510875704,
+      "net_worth": 2172688,
+      "revenue": 4234832.117982119,
+      "trains": 56,
+      "year": 1900
+    },
+    {
+      "cash": 581601.0066894464,
+      "costs": 3538831.5389231555,
+      "debt": 10000000.0,
+      "industry": 502335.0697233733,
+      "net_worth": 2085800,
+      "revenue": 3734865.5910856724,
+      "trains": 56,
+      "year": 1901
+    },
+    {
+      "cash": 1434661.5531300458,
+      "costs": 3456784.0073760897,
+      "debt": 10000000.0,
+      "industry": 979608.8026722949,
+      "net_worth": 3711567,
+      "revenue": 7096016.552672274,
+      "trains": 60,
+      "year": 1902
+    },
+    {
+      "cash": 2106827.883015485,
+      "costs": 4041502.9722006544,
+      "debt": 10000000.0,
+      "industry": 1447172.8458482465,
+      "net_worth": 6186664,
+      "revenue": 8618167.320396572,
+      "trains": 60,
+      "year": 1903
+    },
+    {
+      "cash": 2341624.531756128,
+      "costs": 4433850.780721195,
+      "debt": 10000000.0,
+      "industry": 2166703.504657071,
+      "net_worth": 8480966,
+      "revenue": 9395047.423358262,
+      "trains": 60,
+      "year": 1904
+    },
+    {
+      "cash": 2321098.069186639,
+      "costs": 5545567.129378736,
+      "debt": 10000000.0,
+      "industry": 2846257.018249713,
+      "net_worth": 10028933,
+      "revenue": 10301040.727844462,
+      "trains": 60,
+      "year": 1905
+    },
+    {
+      "cash": 2075641.304151332,
+      "costs": 5462591.260465078,
+      "debt": 10000000.0,
+      "industry": 3089151.9166943952,
+      "net_worth": 10729721,
+      "revenue": 11135936.477119222,
+      "trains": 60,
+      "year": 1906
+    },
+    {
+      "cash": 2186891.624645844,
+      "costs": 6258100.6123151705,
+      "debt": 10000000.0,
+      "industry": 2450811.744211022,
+      "net_worth": 8551647,
+      "revenue": 10399186.908395618,
+      "trains": 60,
+      "year": 1907
+    },
+    {
+      "cash": 1917326.6805745752,
+      "costs": 6099957.025347367,
+      "debt": 10000000.0,
+      "industry": 2227635.376075942,
+      "net_worth": 9551059,
+      "revenue": 9325756.105690226,
+      "trains": 60,
+      "year": 1908
+    },
+    {
+      "cash": 3797439.2279818053,
+      "costs": 5883172.476056658,
+      "debt": 10000000.0,
+      "industry": 2204746.5433612615,
+      "net_worth": 11099596,
+      "revenue": 11851464.041774273,
+      "trains": 60,
+      "year": 1909
+    },
+    {
+      "cash": 3226048.1278701215,
+      "costs": 6255964.45280768,
+      "debt": 9500000.0,
+      "industry": 2621176.6463969313,
+      "net_worth": 15005338,
+      "revenue": 10435012.291660562,
+      "trains": 60,
+      "year": 1910
+    },
+    {
+      "cash": 4065339.251523336,
+      "costs": 6344342.685152605,
+      "debt": 6500000.0,
+      "industry": 3216050.415617317,
+      "net_worth": 17978916,
+      "revenue": 13635756.790495247,
+      "trains": 60,
+      "year": 1911
+    },
+    {
+      "cash": 4543620.062022069,
+      "costs": 6783095.965602323,
+      "debt": 2000000.0,
+      "industry": 3210638.572243359,
+      "net_worth": 21664981,
+      "revenue": 16418135.788307816,
+      "trains": 60,
+      "year": 1912
+    },
+    {
+      "cash": 4731720.3992904,
+      "costs": 7367496.566731796,
+      "debt": 0.0,
+      "industry": 3155832.4177941307,
+      "net_worth": 25253047,
+      "revenue": 14037597.026070505,
+      "trains": 60,
+      "year": 1913
+    },
+    {
+      "cash": 7206222.5046961075,
+      "costs": 7905556.816920817,
+      "debt": 0.0,
+      "industry": 3302896.2843869627,
+      "net_worth": 28256783,
+      "revenue": 14162954.7758421,
+      "trains": 60,
+      "year": 1914
+    },
+    {
+      "cash": 14636057.224962953,
+      "costs": 7463861.696751788,
+      "debt": 0.0,
+      "industry": 3393729.68032445,
+      "net_worth": 32023576,
+      "revenue": 15143696.41701886,
+      "trains": 60,
+      "year": 1915
+    }
+  ]
+}

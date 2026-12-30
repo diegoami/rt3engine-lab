@@ -1,0 +1,428 @@
+{
+  "boot": {
+    "bridges": 3,
+    "build_bars": 1,
+    "city_bonus": 1,
+    "costs": 1,
+    "events": 3,
+    "express": 1,
+    "freight": 5,
+    "industry": 1,
+    "level": 1,
+    "map": "Dutchlantis",
+    "map_sha256": "d96b88fd24e8734381fa59c07c7ceb451ad0c9658fbcf85c55463f803e7877d4",
+    "market": 1,
+    "money": 5,
+    "months": 1200,
+    "obstacles": 1,
+    "opening": 2,
+    "pull": 1,
+    "rivals": 12,
+    "rules": 11,
+    "saved_consist": false,
+    "saved_route": false,
+    "seed": 424,
+    "services": 1,
+    "shared_track": 1,
+    "standing": 1,
+    "stations": [],
+    "territories": 1,
+    "towns": 2,
+    "trains": 10,
+    "weather": 1
+  },
+  "configuration": {
+    "binary_sha256": "f043044a4736a1f3a0f769f6ac507a6609d8b6a9e7e52fe5f93281c7f7f8dc19",
+    "bot": 11,
+    "cars": null,
+    "computer_players": 0,
+    "content": "rt3-content/v1:77cbf4f10b80278002890dcf5ee83c34457b08f7832fd36db58a621750925bc6",
+    "controller": "objective",
+    "git_commit": null,
+    "locomotive": null,
+    "map": "Dutchlantis",
+    "map_sha256": "d96b88fd24e8734381fa59c07c7ceb451ad0c9658fbcf85c55463f803e7877d4",
+    "months": 1200,
+    "ordinary": false,
+    "preferred_answer": null,
+    "profile": "vanilla-105",
+    "schema": 1,
+    "seed": 424,
+    "trains": null
+  },
+  "decisions_sha256": "5523ea70fac5d6b8c953f0f8730854dc7b9c60ae0b60c704d2cbebeb81e4867e",
+  "finish": {
+    "book_value": 94595367.80167751,
+    "cash": 4516533.801677509,
+    "city_bonuses": {
+      "dollars": 0,
+      "offered": 0,
+      "paid": 0
+    },
+    "company_lost_on": null,
+    "date": "January 2051",
+    "debt": 1000000.0,
+    "first_train": 122,
+    "lifetime_costs": 90196821.10525805,
+    "lifetime_revenue": 181012188.90693554,
+    "objectives": {
+      "bronze": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "Munich joined to Dutchlantis"
+          }
+        ],
+        "first_year": 2050,
+        "judged": true,
+        "last_year": 2050
+      },
+      "gold": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "Munich joined to Dutchlantis"
+          },
+          {
+            "met": true,
+            "text": "Camelot joined to Dutchlantis"
+          },
+          {
+            "met": false,
+            "text": "0 of 10 loads of uranium to Dutchlantis"
+          }
+        ],
+        "first_year": null,
+        "judged": true,
+        "last_year": 2050
+      },
+      "silver": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "Munich joined to Dutchlantis"
+          },
+          {
+            "met": true,
+            "text": "Camelot joined to Dutchlantis"
+          }
+        ],
+        "first_year": 2050,
+        "judged": true,
+        "last_year": 2050
+      }
+    },
+    "orders": 761,
+    "outcome_date": "December 2050",
+    "personal_net_worth": 12120377,
+    "result": "silver",
+    "scenario": "silver in December 2050",
+    "simulated_years": 26.0,
+    "standings": null,
+    "state_sha256": "75ea72777312cac1fd817d9e0e6530272456cff02c73d63dbc784fa9732bb65a",
+    "stations": {
+      "built": 48,
+      "cost_without_a_line": 0.0,
+      "left_behind": 0,
+      "without_a_line": 0
+    },
+    "tested_award_player": null,
+    "tick": 9360,
+    "track": {
+      "lines_beside_its_own": 2,
+      "miles_beside_its_own": 181.1,
+      "miles_laid": 3665.7
+    },
+    "unsupported_event_effects": {}
+  },
+  "folder": "08eb8f5f784daa01f38b158687092075388d0cf94d6f42f1f9e52483f81b28c9-recorded",
+  "guide_sha256": "9712ebbc6eeaa182ccfa99067c3e905d1c8d5a9411512b0719aa06ab293ed374",
+  "id": "08eb8f5f784daa01f38b158687092075388d0cf94d6f42f1f9e52483f81b28c9",
+  "opening": {
+    "active_rivals": 0,
+    "cash": 1640000.0,
+    "date": "January 2025",
+    "personal_net_worth": 150000,
+    "stations": 0,
+    "trains": 0
+  },
+  "resumed": false,
+  "schema": 1,
+  "timing_s": {
+    "loading": 2.256735254,
+    "persistence": 48.37784148,
+    "simulation": 24.521392204,
+    "strategy": 816.815431277,
+    "total": 924.092998321,
+    "verification": 31.963632158
+  },
+  "verified": true,
+  "walkthrough_eligible": true,
+  "works": {
+    "loads_from_works": 1583.2,
+    "loads_to_works": 1232.0,
+    "stops": []
+  },
+  "years": [
+    {
+      "cash": 71856.81869267127,
+      "costs": 9211.830263012052,
+      "debt": 0.0,
+      "industry": 391068.64895568317,
+      "net_worth": 232585,
+      "revenue": 391068.64895568317,
+      "trains": 0,
+      "year": 2025
+    },
+    {
+      "cash": 176746.68743079223,
+      "costs": 39755.02880965906,
+      "debt": 0.0,
+      "industry": 474644.89754778,
+      "net_worth": 297731,
+      "revenue": 474644.89754777955,
+      "trains": 0,
+      "year": 2026
+    },
+    {
+      "cash": 204819.82606226622,
+      "costs": 44947.200924285135,
+      "debt": 0.0,
+      "industry": 593020.3395557591,
+      "net_worth": 400149,
+      "revenue": 593020.3395557596,
+      "trains": 0,
+      "year": 2027
+    },
+    {
+      "cash": 448629.7342126626,
+      "costs": 80270.16120536356,
+      "debt": 500000.0,
+      "industry": 734080.0693557602,
+      "net_worth": 512722,
+      "revenue": 734080.0693557598,
+      "trains": 0,
+      "year": 2028
+    },
+    {
+      "cash": 453209.4728615227,
+      "costs": 105541.19983708314,
+      "debt": 500000.0,
+      "industry": 920120.9384859432,
+      "net_worth": 588632,
+      "revenue": 920120.9384859428,
+      "trains": 0,
+      "year": 2029
+    },
+    {
+      "cash": 354580.8930123506,
+      "costs": 124426.34974203625,
+      "debt": 500000.0,
+      "industry": 825797.7698928639,
+      "net_worth": 611795,
+      "revenue": 825797.769892863,
+      "trains": 0,
+      "year": 2030
+    },
+    {
+      "cash": 450439.76176546694,
+      "costs": 124972.44412463688,
+      "debt": 500000.0,
+      "industry": 700831.3128777533,
+      "net_worth": 505934,
+      "revenue": 700831.3128777514,
+      "trains": 0,
+      "year": 2031
+    },
+    {
+      "cash": 316647.2287955063,
+      "costs": 116155.76920722367,
+      "debt": 500000.0,
+      "industry": 552363.2362372633,
+      "net_worth": 497187,
+      "revenue": 552363.2362372633,
+      "trains": 0,
+      "year": 2032
+    },
+    {
+      "cash": 182297.75485211198,
+      "costs": 96024.70996926713,
+      "debt": 500000.0,
+      "industry": 541675.2360258726,
+      "net_worth": 498890,
+      "revenue": 541675.2360258745,
+      "trains": 0,
+      "year": 2033
+    },
+    {
+      "cash": 236254.53312531917,
+      "costs": 81968.51160811924,
+      "debt": 500000.0,
+      "industry": 565925.2898813263,
+      "net_worth": 511322,
+      "revenue": 565925.2898813272,
+      "trains": 0,
+      "year": 2034
+    },
+    {
+      "cash": 503775.3239742879,
+      "costs": 277379.36936092074,
+      "debt": 1000000.0,
+      "industry": 215519.04668449983,
+      "net_worth": 814118,
+      "revenue": 2108878.1602098905,
+      "trains": 3,
+      "year": 2035
+    },
+    {
+      "cash": 383962.12413619243,
+      "costs": 431600.46752605913,
+      "debt": 1000000.0,
+      "industry": 863364.5338012455,
+      "net_worth": 944672,
+      "revenue": 1178270.2676879615,
+      "trains": 3,
+      "year": 2036
+    },
+    {
+      "cash": 503129.8603446605,
+      "costs": 474360.17525558546,
+      "debt": 1000000.0,
+      "industry": 1279482.523524601,
+      "net_worth": 1266242,
+      "revenue": 1573527.911464056,
+      "trains": 3,
+      "year": 2037
+    },
+    {
+      "cash": 609710.8634839938,
+      "costs": 538585.4399194086,
+      "debt": 1000000.0,
+      "industry": 2032590.669621244,
+      "net_worth": 1776334,
+      "revenue": 2505166.4430587385,
+      "trains": 3,
+      "year": 2038
+    },
+    {
+      "cash": 1342333.5728147614,
+      "costs": 1525880.2653347594,
+      "debt": 3000000.0,
+      "industry": 2654917.703425292,
+      "net_worth": 2606260,
+      "revenue": 4917136.97466553,
+      "trains": 10,
+      "year": 2039
+    },
+    {
+      "cash": 1261276.7458654745,
+      "costs": 2092662.7056644508,
+      "debt": 4000000.0,
+      "industry": 3320811.307304036,
+      "net_worth": 4459289,
+      "revenue": 8673322.878715176,
+      "trains": 29,
+      "year": 2040
+    },
+    {
+      "cash": 3033195.309569784,
+      "costs": 3773557.440934656,
+      "debt": 4000000.0,
+      "industry": 3757760.089844037,
+      "net_worth": 5723512,
+      "revenue": 9904860.004638966,
+      "trains": 38,
+      "year": 2041
+    },
+    {
+      "cash": 2219780.7176134908,
+      "costs": 6671813.254764842,
+      "debt": 4000000.0,
+      "industry": 3889532.582242135,
+      "net_worth": 4482233,
+      "revenue": 9150702.662808537,
+      "trains": 39,
+      "year": 2042
+    },
+    {
+      "cash": 3332772.7921945215,
+      "costs": 6031686.9011143185,
+      "debt": 4500000.0,
+      "industry": 3299671.196886752,
+      "net_worth": 4187993,
+      "revenue": 9138655.975695357,
+      "trains": 45,
+      "year": 2043
+    },
+    {
+      "cash": 6883813.303339997,
+      "costs": 7555111.642299801,
+      "debt": 5500000.0,
+      "industry": 3166469.419192292,
+      "net_worth": 6649443,
+      "revenue": 19120465.153445244,
+      "trains": 60,
+      "year": 2044
+    },
+    {
+      "cash": 6387556.931603729,
+      "costs": 8436155.34712109,
+      "debt": 5000000.0,
+      "industry": 3838275.6803409345,
+      "net_worth": 8502314,
+      "revenue": 14769492.97538492,
+      "trains": 61,
+      "year": 2045
+    },
+    {
+      "cash": 6868016.199304428,
+      "costs": 9409123.613062926,
+      "debt": 4000000.0,
+      "industry": 5064085.252589829,
+      "net_worth": 9137919,
+      "revenue": 17910432.88076368,
+      "trains": 64,
+      "year": 2046
+    },
+    {
+      "cash": 8550881.865385251,
+      "costs": 11282646.70011399,
+      "debt": 4000000.0,
+      "industry": 4856559.559676394,
+      "net_worth": 9127323,
+      "revenue": 17740662.366194963,
+      "trains": 61,
+      "year": 2047
+    },
+    {
+      "cash": 7342832.081738392,
+      "costs": 9791861.681685716,
+      "debt": 2500000.0,
+      "industry": 5469181.162199073,
+      "net_worth": 9756890,
+      "revenue": 18503586.898038775,
+      "trains": 61,
+      "year": 2048
+    },
+    {
+      "cash": 2773066.1557660108,
+      "costs": 11040307.357848257,
+      "debt": 2500000.0,
+      "industry": 5841168.253164925,
+      "net_worth": 11122700,
+      "revenue": 18351929.431875825,
+      "trains": 55,
+      "year": 2049
+    },
+    {
+      "cash": 4516533.801677509,
+      "costs": 10040815.537560582,
+      "debt": 1000000.0,
+      "industry": 5958157.546814263,
+      "net_worth": 12120377,
+      "revenue": 19165570.183471918,
+      "trains": 57,
+      "year": 2050
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "boot": {
+    "bridges": 3,
+    "city_bonus": 1,
+    "costs": 1,
+    "events": 3,
+    "express": 1,
+    "freight": 5,
+    "industry": 1,
+    "level": 1,
+    "map": "Japan Trembles",
+    "map_sha256": "4858650982f1b57bed00fc467445e802b1cfcb5b79c380ca51e29544943998bd",
+    "market": 1,
+    "money": 5,
+    "months": 1200,
+    "obstacles": 1,
+    "opening": 2,
+    "pull": 1,
+    "rivals": 12,
+    "rules": 11,
+    "saved_consist": false,
+    "saved_route": false,
+    "seed": 301,
+    "services": 1,
+    "shared_track": 1,
+    "standing": 1,
+    "stations": [],
+    "territories": 1,
+    "towns": 2,
+    "track_limit": 1,
+    "trains": 10,
+    "weather": 1
+  },
+  "configuration": {
+    "binary_sha256": "f043044a4736a1f3a0f769f6ac507a6609d8b6a9e7e52fe5f93281c7f7f8dc19",
+    "bot": 11,
+    "cars": null,
+    "computer_players": 0,
+    "content": "rt3-content/v1:77cbf4f10b80278002890dcf5ee83c34457b08f7832fd36db58a621750925bc6",
+    "controller": "objective",
+    "git_commit": null,
+    "locomotive": null,
+    "map": "Japan Trembles",
+    "map_sha256": "4858650982f1b57bed00fc467445e802b1cfcb5b79c380ca51e29544943998bd",
+    "months": 1200,
+    "ordinary": false,
+    "preferred_answer": null,
+    "profile": "vanilla-105",
+    "schema": 1,
+    "seed": 301,
+    "trains": null
+  },
+  "decisions_sha256": "d8e7fcf0243774643962135810a65369b993316bf8ff31136c3c99ec5f984da3",
+  "finish": {
+    "book_value": 35335622.54077218,
+    "cash": 1755678.5407721787,
+    "city_bonuses": {
+      "dollars": 0,
+      "offered": 0,
+      "paid": 0
+    },
+    "company_lost_on": null,
+    "date": "January 1986",
+    "debt": 6500000.0,
+    "first_train": 0,
+    "lifetime_costs": 51191443.88766543,
+    "lifetime_revenue": 68870415.42843755,
+    "objectives": {
+      "bronze": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "35 of 20 loads of meat to Niigata"
+          }
+        ],
+        "first_year": 1985,
+        "judged": true,
+        "last_year": 1985
+      },
+      "gold": {
+        "checks_at_finish": [
+          {
+            "met": true,
+            "text": "Tokyo to Niigata"
+          },
+          {
+            "met": true,
+            "text": "Tokyo to Toyama"
+          },
+          {
+            "met": true,
+            "text": "Tokyo to Nagoya"
+          },
+          {
+            "met": false,
+            "text": "35 of 100 meat to Niigata"
+          },
+          {
+            "met": true,
+            "text": "57 of 50 clothing to Niigata"
+          },
+          {
+            "met": true,
+            "text": "Tokyo joined to Japan"
+          }
+        ],
+        "first_year": null,
+        "judged": true,
+        "last_year": 1985
+      },
+      "silver": {
+        "checks_at_finish": [
+          {
+            "met": false,
+            "text": "35 of 50 loads of meat to Niigata"
+          },
+          {
+            "met": true,
+            "text": "57 of 25 loads of clothing to Niigata"
+          }
+        ],
+        "first_year": 1985,
+        "judged": true,
+        "last_year": 1985
+      }
+    },
+    "orders": 876,
+    "outcome_date": "December 1985",
+    "personal_net_worth": 4032439,
+    "result": "bronze",
+    "scenario": "bronze in December 1985",
+    "simulated_years": 22.0,
+    "standings": null,
+    "state_sha256": "db501144ecc7af1da28b87db55b1eff32a52b54e2e8cc175ce3dd03e2b86edd2",
+    "stations": {
+      "built": 16,
+      "cost_without_a_line": 0.0,
+      "left_behind": 0,
+      "without_a_line": 0
+    },
+    "tested_award_player": null,
+    "tick": 7920,
+    "track": {
+      "lines_beside_its_own": 0,
+      "miles_beside_its_own": 0.0,
+      "miles_laid": 742.9
+    },
+    "unsupported_event_effects": {}
+  },
+  "folder": "e40b601f04f3962354561cca57313a1ae109076c1d2d4e1d5ab71ee7429a76a0-recorded",
+  "guide_sha256": "fa28dbbb3b13b69f96822e89dfead122316af1d695e5c7b1a27f08ab333dd9a6",
+  "id": "e40b601f04f3962354561cca57313a1ae109076c1d2d4e1d5ab71ee7429a76a0",
+  "opening": {
+    "active_rivals": 1,
+    "cash": 3341265.0,
+    "date": "January 1964",
+    "personal_net_worth": 1108000,
+    "stations": 7,
+    "trains": 2
+  },
+  "resumed": false,
+  "schema": 1,
+  "timing_s": {
+    "loading": 1.565216891,
+    "persistence": 20.832000564,
+    "simulation": 11.443166804,
+    "strategy": 85.351461177,
+    "total": 133.693043588,
+    "verification": 14.44982692
+  },
+  "verified": true,
+  "walkthrough_eligible": true,
+  "works": {
+    "loads_from_works": 533.2,
+    "loads_to_works": 584.0,
+    "stops": []
+  },
+  "years": [
+    {
+      "cash": 775041.0811240505,
+      "costs": 2004318.321969324,
+      "debt": 0.0,
+      "industry": 145639.8134937676,
+      "net_worth": 986739,
+      "revenue": 1708505.403093377,
+      "trains": 12,
+      "year": 1964
+    },
+    {
+      "cash": 575761.4845750689,
+      "costs": 1067973.221728327,
+      "debt": 0.0,
+      "industry": 317351.9454918471,
+      "net_worth": 1181472,
+      "revenue": 1648693.6251793478,
+      "trains": 14,
+      "year": 1965
+    },
+    {
+      "cash": 1072977.368638285,
+      "costs": 1409721.7488354812,
+      "debt": 500000.0,
+      "industry": 507538.1980842438,
+      "net_worth": 1304330,
+      "revenue": 2126937.6328986976,
+      "trains": 17,
+      "year": 1966
+    },
+    {
+      "cash": 461825.13015061774,
+      "costs": 8170367.563982208,
+      "debt": 1000000.0,
+      "industry": 771532.715387131,
+      "net_worth": 675794,
+      "revenue": 1470663.325494553,
+      "trains": 10,
+      "year": 1967
+    },
+    {
+      "cash": 823015.0345445817,
+      "costs": 1674638.1040636227,
+      "debt": 1000000.0,
+      "industry": 756796.2694439236,
+      "net_worth": 617663,
+      "revenue": 1175828.0084575964,
+      "trains": 4,
+      "year": 1968
+    },
+    {
+      "cash": 319517.867834693,
+      "costs": 539828.0911203381,
+      "debt": 1000000.0,
+      "industry": 714638.5027795881,
+      "net_worth": 599201,
+      "revenue": 1026330.9244104484,
+      "trains": 3,
+      "year": 1969
+    },
+    {
+      "cash": 732221.7486312496,
+      "costs": 418426.16878343374,
+      "debt": 1000000.0,
+      "industry": 586632.1071971576,
+      "net_worth": 575925,
+      "revenue": 1031130.049579978,
+      "trains": 4,
+      "year": 1970
+    },
+    {
+      "cash": 784671.9051541913,
+      "costs": 573824.0824271385,
+      "debt": 1000000.0,
+      "industry": 571411.2836277923,
+      "net_worth": 737192,
+      "revenue": 846274.2389500607,
+      "trains": 3,
+      "year": 1971
+    },
+    {
+      "cash": 857995.302193,
+      "costs": 576405.6073218621,
+      "debt": 1500000.0,
+      "industry": 664238.6171536352,
+      "net_worth": 1065043,
+      "revenue": 1646486.0043606684,
+      "trains": 6,
+      "year": 1972
+    },
+    {
+      "cash": 1026499.4944068914,
+      "costs": 973813.413630914,
+      "debt": 2500000.0,
+      "industry": 826051.9365332909,
+      "net_worth": 1441416,
+      "revenue": 2249453.605844818,
+      "trains": 10,
+      "year": 1973
+    },
+    {
+      "cash": 1421740.8727330237,
+      "costs": 1175599.246810194,
+      "debt": 2500000.0,
+      "industry": 1204803.5880269567,
+      "net_worth": 1844814,
+      "revenue": 2570840.6251363326,
+      "trains": 11,
+      "year": 1974
+    },
+    {
+      "cash": 1172996.231992172,
+      "costs": 2019929.2050030045,
+      "debt": 4000000.0,
+      "industry": 1540114.9375531934,
+      "net_worth": 2148825,
+      "revenue": 3682578.564262174,
+      "trains": 19,
+      "year": 1975
+    },
+    {
+      "cash": 1921288.7886456966,
+      "costs": 1702822.377404157,
+      "debt": 4000000.0,
+      "industry": 1935751.8748535588,
+      "net_worth": 2857494,
+      "revenue": 4181114.9340576716,
+      "trains": 22,
+      "year": 1976
+    },
+    {
+      "cash": 762410.3976306621,
+      "costs": 2595737.205514092,
+      "debt": 5500000.0,
+      "industry": 2251815.0531464964,
+      "net_worth": 3069131,
+      "revenue": 4389433.8144990355,
+      "trains": 26,
+      "year": 1977
+    },
+    {
+      "cash": 1210413.6175703406,
+      "costs": 2870900.7435570955,
+      "debt": 7500000.0,
+      "industry": 2210677.3310505096,
+      "net_worth": 3066256,
+      "revenue": 4248903.963496797,
+      "trains": 40,
+      "year": 1978
+    },
+    {
+      "cash": 2029691.416534799,
+      "costs": 3492052.2161583826,
+      "debt": 7500000.0,
+      "industry": 2308865.3316511475,
+      "net_worth": 2964603,
+      "revenue": 4611330.015122816,
+      "trains": 40,
+      "year": 1979
+    },
+    {
+      "cash": 1438780.8185560391,
+      "costs": 3489639.3278848305,
+      "debt": 7500000.0,
+      "industry": 2315896.555833809,
+      "net_worth": 3040159,
+      "revenue": 4978745.729906067,
+      "trains": 40,
+      "year": 1980
+    },
+    {
+      "cash": 1610590.651750575,
+      "costs": 2797117.03133142,
+      "debt": 7500000.0,
+      "industry": 2191731.57222867,
+      "net_worth": 3252423,
+      "revenue": 5149035.864526026,
+      "trains": 44,
+      "year": 1981
+    },
+    {
+      "cash": 1669324.8517995009,
+      "costs": 3008382.3331494853,
+      "debt": 7500000.0,
+      "industry": 2171893.7485304177,
+      "net_worth": 3470347,
+      "revenue": 4867116.533198394,
+      "trains": 47,
+      "year": 1982
+    },
+    {
+      "cash": 960901.4551534966,
+      "costs": 4009092.4014036134,
+      "debt": 7500000.0,
+      "industry": 1994275.5109221525,
+      "net_worth": 3314020,
+      "revenue": 4855380.004757591,
+      "trains": 48,
+      "year": 1983
+    },
+    {
+      "cash": 2122172.9638213757,
+      "costs": 3282612.0428189114,
+      "debt": 7500000.0,
+      "industry": 2093201.9001195654,
+      "net_worth": 3952841,
+      "revenue": 5403883.551486738,
+      "trains": 52,
+      "year": 1984
+    },
+    {
+      "cash": 1755678.5407721787,
+      "costs": 3338243.4327675924,
+      "debt": 6500000.0,
+      "industry": 2175285.3381485343,
+      "net_worth": 4032439,
+      "revenue": 5001749.0097183585,
+      "trains": 57,
+      "year": 1985
+    }
+  ]
+}
