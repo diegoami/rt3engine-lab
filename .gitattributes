@@ -1,2 +1,7 @@
+# Recordings are checked by the digest of their bytes: no line ending may be changed.
+*.json -text
+*.jsonl -text
+*.rt3game -text
 wins/** -text
 results/** -text
+medals-version-*/** -text
