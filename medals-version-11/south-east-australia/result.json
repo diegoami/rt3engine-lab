@@ -1,5 +1,6 @@
 {
   "boot": {
+    "angles": 1,
     "bridges": 3,
     "city_bonus": 1,
     "costs": 1,
@@ -30,7 +31,7 @@
     "weather": 1
   },
   "configuration": {
-    "binary_sha256": "f043044a4736a1f3a0f769f6ac507a6609d8b6a9e7e52fe5f93281c7f7f8dc19",
+    "binary_sha256": "25b86d931794f3a83e518d42564f68cd48f2f0a4b603ec46c22fad3e304fb559",
     "bot": 11,
     "cars": null,
     "computer_players": 0,
@@ -48,7 +49,7 @@
     "seed": 424,
     "trains": null
   },
-  "decisions_sha256": "ff806fc1003c71b185896ae20e684b993e8236601cf75548b16d526157e9dea1",
+  "decisions_sha256": "3e2139e87c1e1448fc8ceabdedba06fb9b16b29f60ca050a8719c5fc5afc2cfe",
   "finish": {
     "book_value": 10865368.833168324,
     "cash": 762532.8331683229,
@@ -121,7 +122,7 @@
     "scenario": "silver in December 1975",
     "simulated_years": 26.0,
     "standings": null,
-    "state_sha256": "b5d6ce621739b98b3f3c1fbf04765b8cbd4c635d6f45df42c16669b6b15f6987",
+    "state_sha256": "183088d32c6a85b699b52e768a8a83c58cad7963f7a46d4b47c1b77878e876f2",
     "stations": {
       "built": 7,
       "cost_without_a_line": 0.0,
@@ -137,9 +138,9 @@
     },
     "unsupported_event_effects": {}
   },
-  "folder": "ea8c9eda4f004d283bcd5529910280110f6b28f9ea1f70cf98d2b7da8be673b4-recorded",
-  "guide_sha256": "76eedc38a1c92599a2d88210a7c466664f68a700381a8dab7f29dadc15b6cd68",
-  "id": "ea8c9eda4f004d283bcd5529910280110f6b28f9ea1f70cf98d2b7da8be673b4",
+  "folder": "e0e4b6128435a4496caab8b835e59577c87a054b56ee8c6f1449f05ac34084a1-recorded",
+  "guide_sha256": "9c265638fbdf230821a3ae217b87d5b432057fc7e372637de6c1b40ec9574089",
+  "id": "e0e4b6128435a4496caab8b835e59577c87a054b56ee8c6f1449f05ac34084a1",
   "opening": {
     "active_rivals": 0,
     "cash": 1640000.0,
@@ -151,12 +152,12 @@
   "resumed": false,
   "schema": 1,
   "timing_s": {
-    "loading": 1.419624942,
-    "persistence": 32.290010664,
-    "simulation": 11.078288194,
-    "strategy": 14.416571663,
-    "total": 78.223142097,
-    "verification": 18.981357952
+    "loading": 0.745323009,
+    "persistence": 21.458177257,
+    "simulation": 7.302109317,
+    "strategy": 8.510416333,
+    "total": 52.656898312,
+    "verification": 13.868517168
   },
   "verified": true,
   "walkthrough_eligible": true,

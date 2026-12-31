@@ -85,7 +85,8 @@ Made on 30 December 2026 with version 11 of the bot, the one that rt3engine play
 - **No medal yet:** Alternate USA, France, Greenland Growing, Mexico, Orient Express, Pacific NW, Poland, Southern Pacific, State of Germany. In *Alternate USA* only gold can be won at all, by a fault of the map itself.
 - **The bot cannot play** *Go West!*, which has rules of its own, and *War Effort*, where nothing can be built.
 - **Fewer golds than the list of 27 December had** does not say that the bot got worse, nor that it did not: new games go by other rules since. They begin as the original's do, no track can be laid over buildings, and rivals grow as the original's. The two lists cannot be compared.
-- Every recording was played again from its orders with the engine of 30 December (`c96c9ff9`) and came to the same end.
+- **Recorded again on 31 December 2026,** all thirty, with every medal and date as before: an older recording of *Pacific Coastal* parted on Windows, whose sines end in another last digit than Linux's ([rt3engine#757](https://github.com/diegoami/rt3engine/issues/757)). These reckon the same on every machine, and need rt3engine of 31 December or later. The older ones in `wins/` go by the platform's sines; on a Windows PC all 23 came to the same end.
+- Every recording was played again from its orders and came to the same end.
 
 **What version 11 does better than version 10:** it leaves its own track half way to a new town instead of laying a second line beside it. In the same four games of each scenario it won 38 golds, version 10 had 31. In five scenarios its best medal is a better one: *California Island*, *Dutchlantis* and *Germany* silver for bronze, *Eastern China* and *South East USA* gold for silver. The 30 recordings of version 10 are in this repository's history, at [`517a7857`](https://github.com/diegoami/rt3engine-lab/tree/517a7857/medals-version-10).
 

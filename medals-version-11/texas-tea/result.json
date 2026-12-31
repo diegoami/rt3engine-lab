@@ -1,5 +1,6 @@
 {
   "boot": {
+    "angles": 1,
     "bridges": 3,
     "city_bonus": 1,
     "costs": 1,
@@ -31,7 +32,7 @@
     "weather": 1
   },
   "configuration": {
-    "binary_sha256": "f043044a4736a1f3a0f769f6ac507a6609d8b6a9e7e52fe5f93281c7f7f8dc19",
+    "binary_sha256": "25b86d931794f3a83e518d42564f68cd48f2f0a4b603ec46c22fad3e304fb559",
     "bot": 11,
     "cars": null,
     "computer_players": 0,
@@ -150,8 +151,8 @@
     },
     "unsupported_event_effects": {}
   },
-  "folder": "424458da527843e3ed2bce2772a6e63610753c59e96ea624f1011cb29c12700c-recorded",
-  "id": "424458da527843e3ed2bce2772a6e63610753c59e96ea624f1011cb29c12700c",
+  "folder": "2f136222d41ea763178319e993af9d462efeb8b56567f27698305ce9cddbb283-recorded",
+  "id": "2f136222d41ea763178319e993af9d462efeb8b56567f27698305ce9cddbb283",
   "opening": {
     "active_rivals": 0,
     "cash": 1100000.0,
@@ -163,12 +164,12 @@
   "resumed": false,
   "schema": 1,
   "timing_s": {
-    "loading": 3.326531922,
-    "persistence": 89.920380563,
-    "simulation": 41.860909002,
-    "strategy": 103.344074905,
-    "total": 303.828855215,
-    "verification": 65.316146972
+    "loading": 1.751391236,
+    "persistence": 55.648798447,
+    "simulation": 26.205458093,
+    "strategy": 55.219846593,
+    "total": 172.50960281,
+    "verification": 33.344599457
   },
   "verified": true,
   "walkthrough_eligible": false,

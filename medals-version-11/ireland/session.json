@@ -1,5 +1,6 @@
 {
   "boot": {
+    "angles": 1,
     "bridges": 3,
     "city_bonus": 1,
     "costs": 1,
@@ -34,7 +35,7 @@
   "format": "rt3ctl-session-checkpoint",
   "horizon_months": 1200,
   "log": "orders.jsonl",
-  "log_sha256": "a25265567036d183aa71c0e2ffac5a3b25e8e311188531dfc28e6b9f420cfa10",
+  "log_sha256": "6a0466f20f266f4c7dfa39eac686e52fe5f1660d39025996a95e4187d576f1fb",
   "month": 312,
   "orders": 1501,
   "profile": {
@@ -42,9 +43,9 @@
     "id": "vanilla-105",
     "rules": "1.05"
   },
-  "session_id": "7b41e78394ad7ad413b6934a4d9ff35481b9db957640274a8a3bacdbd92dfa38",
+  "session_id": "96c730ae881d9ffcf54446c4796e2a686e3de45be9f2ec928f6f72e9f2dd796a",
   "session_version": 5,
-  "state_sha256": "a873eecf571622dbd68ead5646ce67ff229319d77e545e49b497ac616413fd59",
+  "state_sha256": "fa108b758dbdf63b287d5be0cf683b7cbe6cf1b30d1a9abfe259b735843a9455",
   "tick": 9360,
   "version": 2
 }
